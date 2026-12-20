@@ -1,6 +1,611 @@
 {
   "cutscenes": {},
   "other": {
+    "ash001": [
+      "Nice to be back in Haven City, right?",
+      "This challenge is all about speed,",
+      "so keep the engine screaming and your eyes on the road."
+    ],
+    "ash002": [
+      "Welcome back to Haven City.",
+      "You remember the place, right?",
+      "This city's seen its share of fighting",
+      "but the streets are going to get even bloodier",
+      "when you mix it up today. ",
+      "Stay sharp and watch for laggers,",
+      "they get you from behind before you know what hit you."
+    ],
+    "ash004": [
+      "Another race through the bush.",
+      "The jungle here can get tight so watch your lines.",
+      "Don't forget to use a weapon when you have it.",
+      "If you hesitate you'll miss chances.",
+      "You use it or lose it I say.",
+      "Show me how it's done."
+    ],
+    "ash006": [
+      "I love a racer with a big gun, so if you've got it, use it.",
+      "This fight is all about the frags,",
+      "so keep moving and find your targets,",
+      "and don't be one yourself.",
+      "If you get a clear shot, take it,",
+      "but wait for the perfect moment to strike.",
+      "Go get 'em, big gun."
+    ],
+    "ash007": [
+      "This battle will go to the one who keeps their head on straight.",
+      "Think with your head first and your weapons second.",
+      "When it gets crowded, hit those turbos to blast clear.",
+      "Make yourself a hard target to hit,",
+      "and you'll come out ahead."
+    ],
+    "ash008": [
+      "This is a time challenge.",
+      "I know you can milk a ton of speed out of your ride.",
+      "So get out there and rock and roll.",
+      "The faster times will be all that people remember.",
+      "There are no points for slowpokes. "
+    ],
+    "ash009r": [
+      "We're not feeling so good here, Jak.",
+      "Get him quickly or it's all over for us."
+    ],
+    "ash010r": [
+      "Faster, Jak! We're running out of time!"
+    ],
+    "ash011r": [
+      "Keira just passed out. Hurry!"
+    ],
+    "ash012r": [
+      "Jak, what happened?"
+    ],
+    "ash015": [
+      "These Death Races sure do wonders for a girl's aim.",
+      "This little rumble is through the Precursor Temple,",
+      "and I bet it's more action than those old monuments",
+      "have seen for some time.",
+      "Let's give 'em a show."
+    ],
+    "ash016": [
+      "Here's another Freeze Rally to get you hot and bothered.",
+      "If you want to master this course,",
+      "memorize the placements of clock freezers",
+      "around all the blind corners.",
+      "Those extra time stops will really drop your overall time."
+    ],
+    "ash017": [
+      "You ready for a little Rush Hour in Spargus City?",
+      "This race will test your reflexes big time,",
+      "as you go head to head with loads of traffic",
+      "that won't flinch in the game of chicken.",
+      "Let's see if you've got the brass to open it up here."
+    ],
+    "ash018": [
+      "I like my races like I like my men:",
+      "I start from the bottom and work up.",
+      "This event through the waterworks",
+      "goes from the sewers below to the Haven streets above,",
+      "and it will test every ounce of your skill and stamina.",
+      "Go get 'em, tiger."
+    ],
+    "ash019": [
+      "Let's try a nice little Death Race",
+      "up and over the Mountaintop Highway.",
+      "Phew...",
+      "All those ups and downs are enough to make a girl sweat.",
+      "And you'll be sweating if you don't win this event.",
+      "Show 'em how it's done, Jak."
+    ],
+    "ash106r": [
+      "No!"
+    ],
+    "ash107r": [
+      "Not good!"
+    ],
+    "ash108r": [
+      "Oh yeah!"
+    ],
+    "ash109r": [
+      "I win."
+    ],
+    "ash111r": [
+      "One for the trophy case."
+    ],
+    "ash112r": [
+      "One for the record book."
+    ],
+    "ash114r": [
+      "In the bag, baby."
+    ],
+    "ash115r": [
+      "Gotcha!"
+    ],
+    "ash116r": [
+      "Feeling good!"
+    ],
+    "ash117r": [
+      "See you at the finish line!"
+    ],
+    "ash119r": [
+      "Lock and load!"
+    ],
+    "ash120r": [
+      "Eat this!"
+    ],
+    "ash134r": [
+      "Eat concrete!"
+    ],
+    "ash135r": [
+      "Eat wall!"
+    ],
+    "ash136r": [
+      "Chew concrete!"
+    ],
+    "ash139r": [
+      "Slide over!"
+    ],
+    "ash155r": [
+      "Kiss the wall!"
+    ],
+    "ash159r": [
+      "I'm hit!"
+    ],
+    "ash160r": [
+      "I'm taking fire!"
+    ],
+    "ash163r": [
+      "You ready for a girl to beat you?"
+    ],
+    "ash164r": [
+      "Watch out boys, here I come."
+    ],
+    "ash165r": [
+      "All right, let's race."
+    ],
+    "ash166r": [
+      "Let's mix it up."
+    ],
+    "ash167r": [
+      "Good luck, sweethearts."
+    ],
+    "ash168r": [
+      "Gentlemen, start my engine."
+    ],
+    "ash169r": [
+      "Let's kick it."
+    ],
+    "ash170r": [
+      "Last one in is a rotten egg."
+    ],
+    "ash171r": [
+      "Ready to race."
+    ],
+    "ash172r": [
+      "Let's do this."
+    ],
+    "ash173r": [
+      "Let's cruise."
+    ],
+    "ash174r": [
+      "All right, let's rock."
+    ],
+    "ash175r": [
+      "Race time."
+    ],
+    "ash176r": [
+      "I'm ready to roll."
+    ],
+    "ash177r": [
+      "Here we go."
+    ],
+    "ash178r": [
+      "I'll show you all how it's done."
+    ],
+    "ash179r": [
+      "I'll show you boys how it's done."
+    ],
+    "ash180r": [
+      "Here we go, everyone."
+    ],
+    "ash181r": [
+      "Good luck, all."
+    ],
+    "ash182r": [
+      "Want a kiss?"
+    ],
+    "ash183r": [
+      "Here's a little kiss."
+    ],
+    "ash184r": [
+      "Let's kiss bumpers."
+    ],
+    "ash185r": [
+      "Bump and grind."
+    ],
+    "ash186r": [
+      "Do you need a hug?"
+    ],
+    "ash187r": [
+      "How's that?"
+    ],
+    "ash188r": [
+      "Don't piss me off!"
+    ],
+    "ash189r": [
+      "You feeling me?"
+    ],
+    "ash190r": [
+      "Move over!"
+    ],
+    "ash191r": [
+      "Get clear!"
+    ],
+    "ash192r": [
+      "Give it up!"
+    ],
+    "ash193r": [
+      "Watch it!"
+    ],
+    "ash194r": [
+      "Get back!"
+    ],
+    "ash195r": [
+      "Move that pile of junk!"
+    ],
+    "ash196r": [
+      "Off the road!"
+    ],
+    "ash197r": [
+      "Do you mind?"
+    ],
+    "ash198r": [
+      "Don't make me get Krimzon on you!"
+    ],
+    "ash199r": [
+      "Ladies first!"
+    ],
+    "ash200r": [
+      "Red racer coming through!"
+    ],
+    "ash201r": [
+      "Watch out for this woman driver."
+    ],
+    "ash202r": [
+      "Not so fast!"
+    ],
+    "ash203r": [
+      "See you at the finish line."
+    ],
+    "ash204r": [
+      "See you boys at the finish line."
+    ],
+    "ash205r": [
+      "Coming through."
+    ],
+    "ash206r": [
+      "Passing through."
+    ],
+    "ash207r": [
+      "Sorry guys, I'm late."
+    ],
+    "ash208r": [
+      "Move over, guys."
+    ],
+    "ash209r": [
+      "This is my race, rookie."
+    ],
+    "ash210r": [
+      "Stay clear!"
+    ],
+    "ash211r": [
+      "Is that all you've got?"
+    ],
+    "ash212r": [
+      "Look out!"
+    ],
+    "ash213r": [
+      "Buh-bye!"
+    ],
+    "ash214r": [
+      "Lead, follow, or get the hell out of the way!"
+    ],
+    "ash215r": [
+      "Stay clear, slowpoke!"
+    ],
+    "ash216r": [
+      "Out of my way, everyone!"
+    ],
+    "ash217r": [
+      "Get a good look at my rear."
+    ],
+    "ash218r": [
+      "I've got a couple of guns for you."
+    ],
+    "ash219r": [
+      "You gonna take that from girl?"
+    ],
+    "ash220r": [
+      "Here's a little present"
+    ],
+    "ash221r": [
+      "Boom, baby!"
+    ],
+    "ash222r": [
+      "See you, boy."
+    ],
+    "ash223r": [
+      "Girl power."
+    ],
+    "ash224r": [
+      "Girls rock."
+    ],
+    "ash225r": [
+      "Here's a red rocket."
+    ],
+    "ash226r": [
+      "Here's a red rocket for you."
+    ],
+    "ash227r": [
+      "Oh yeah, that had to hurt."
+    ],
+    "ash228r": [
+      "Wham, bam, thank you ma'am."
+    ],
+    "ash229r": [
+      "Right in the kisser."
+    ],
+    "ash230r": [
+      "Sleep tight, sweetheart."
+    ],
+    "ash231r": [
+      "Here's a little pain for your trouble."
+    ],
+    "ash232r": [
+      "Here's some trouble."
+    ],
+    "ash233r": [
+      "Kiss this."
+    ],
+    "ash234r": [
+      "Eat this."
+    ],
+    "ash235r": [
+      "Up your exhaust pipes!"
+    ],
+    "ash236r": [
+      "Get some, get some!"
+    ],
+    "ash237r": [
+      "Hey, you want a little of this?"
+    ],
+    "ash238r": [
+      "I got more where that came from."
+    ],
+    "ash239r": [
+      "I got plenty more where that came from."
+    ],
+    "ash240r": [
+      "Don't mess with me!"
+    ],
+    "ash241r": [
+      "Sorry, but that's the game."
+    ],
+    "ash242r": [
+      "Here's a little pain."
+    ],
+    "ash243r": [
+      "Have a missile where it counts!"
+    ],
+    "ash244r": [
+      "Here's a little missile music."
+    ],
+    "ash245r": [
+      "This one's for you."
+    ],
+    "ash246r": [
+      "Say good night, sweetheart."
+    ],
+    "ash247r": [
+      "Fire in the hole."
+    ],
+    "ash248r": [
+      "Here's a little mine to go."
+    ],
+    "ash249r": [
+      "Have a mine, buddy."
+    ],
+    "ash250r": [
+      "Have a present!."
+    ],
+    "ash251r": [
+      "Here's a present."
+    ],
+    "ash252r": [
+      "No!"
+    ],
+    "ash253r": [
+      "No!"
+    ],
+    "ash254r": [
+      "Ah! I'm taking hits!"
+    ],
+    "ash255r": [
+      "Incoming!"
+    ],
+    "ash256r": [
+      "Not looking good!"
+    ],
+    "ash257r": [
+      "Not good!"
+    ],
+    "ash258r": [
+      "I'm getting rocked here!"
+    ],
+    "ash259r": [
+      "I'm getting burned!"
+    ],
+    "ash260r": [
+      "My ride's getting peppered!"
+    ],
+    "ash262r": [
+      "Stop it!"
+    ],
+    "ash263r": [
+      "You'd hit a girl?"
+    ],
+    "ash264r": [
+      "Turn and burn!"
+    ],
+    "ash265r": [
+      "Okay boys, now you've pissed me off!"
+    ],
+    "ash266r": [
+      "Now I'm hurting!"
+    ],
+    "ash267r": [
+      "Okay, that hurt."
+    ],
+    "ash268r": [
+      "That sucked."
+    ],
+    "ash269r": [
+      "That's going to leave a mark."
+    ],
+    "ash270r": [
+      "No!"
+    ],
+    "ash273r": [
+      "Damn it!"
+    ],
+    "ash274r": [
+      "Not good!"
+    ],
+    "ash275r": [
+      "Please!"
+    ],
+    "ash276r": [
+      "Oh, now I'm angry."
+    ],
+    "ash282r": [
+      "You can't match me."
+    ],
+    "ash286r": [
+      "Boys, this is my race."
+    ],
+    "ash287r": [
+      "Yes!"
+    ],
+    "ash291r": [
+      "Let me show you how it's done."
+    ],
+    "ash294r": [
+      "One lap finished."
+    ],
+    "ash295r": [
+      "Another lap in the books."
+    ],
+    "ash296r": [
+      "Another lap down. Looking good!"
+    ],
+    "ash297r": [
+      "Another lap over."
+    ],
+    "ash298r": [
+      "One lap to go."
+    ],
+    "ash299r": [
+      "Last lap."
+    ],
+    "ash300r": [
+      "Final lap."
+    ],
+    "ash301r": [
+      "We're on to the final lap."
+    ],
+    "ash302r": [
+      "Only one more to go."
+    ],
+    "ash303r": [
+      "This is it, last lap."
+    ],
+    "ash304r": [
+      "To the finish!"
+    ],
+    "ash305r": [
+      "I did it! I won!"
+    ],
+    "ash306r": [
+      "I won!"
+    ],
+    "ash307r": [
+      "One for the women!"
+    ],
+    "ash308r": [
+      "One for the girls!"
+    ],
+    "ash309r": [
+      "My win."
+    ],
+    "ash310r": [
+      "Oh yeah, I beat you all."
+    ],
+    "ash311r": [
+      "I win again."
+    ],
+    "ash312r": [
+      "This one was for the Guard."
+    ],
+    "ash313r": [
+      "Oh, that must have hurt."
+    ],
+    "ash314r": [
+      "How's that for talent?"
+    ],
+    "ash315r": [
+      "Another one's mine, hear me roar."
+    ],
+    "ash316r": [
+      "I lost."
+    ],
+    "ash317r": [
+      "No!"
+    ],
+    "ash318r": [
+      "Another loss."
+    ],
+    "ash319r": [
+      "Not again!"
+    ],
+    "ash320r": [
+      "Ugh! Another failure."
+    ],
+    "ash321r": [
+      "Fine. Let's go again."
+    ],
+    "ash322r": [
+      "Maybe this time, but let's try again."
+    ],
+    "ash323r": [
+      "Okay, so I lost."
+    ],
+    "ash330r": [
+      "Rock and roll."
+    ],
+    "ash345r": [
+      "That's mine."
+    ],
+    "ash346r": [
+      "I'll take that."
+    ],
+    "ash347r": [
+      "One more for me."
+    ],
+    "ash348r": [
+      "I'm going to get them all."
+    ],
+    "ash349r": [
+      "You better watch out or I'm going to get them all."
+    ],
     "keit101r": [
       "It's been a while since you've raced, Jak.",
       "So let's take your vehicle out on a track",
