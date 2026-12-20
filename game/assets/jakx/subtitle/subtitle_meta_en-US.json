@@ -2389,6 +2389,3028 @@
         }
       ]
     },
+    "dax005r": {
+      "lines": [
+        {
+          "frame_end": 58,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax006r": {
+      "lines": [
+        {
+          "frame_end": 61,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax007r": {
+      "lines": [
+        {
+          "frame_end": 21,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax008r": {
+      "lines": [
+        {
+          "frame_end": 97,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        },
+        {
+          "frame_end": 144,
+          "frame_start": 98,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax009r": {
+      "lines": [
+        {
+          "frame_end": 106,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        },
+        {
+          "frame_end": 155,
+          "frame_start": 107,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax010r": {
+      "lines": [
+        {
+          "frame_end": 31,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax011r": {
+      "lines": [
+        {
+          "frame_end": 95,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax012": {
+      "lines": [
+        {
+          "frame_end": 85,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        },
+        {
+          "frame_end": 124,
+          "frame_start": 86,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        },
+        {
+          "frame_end": 219,
+          "frame_start": 125,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        },
+        {
+          "frame_end": 262,
+          "frame_start": 220,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        },
+        {
+          "frame_end": 350,
+          "frame_start": 263,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        },
+        {
+          "frame_end": 400,
+          "frame_start": 351,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax013": {
+      "lines": [
+        {
+          "frame_end": 78,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax014": {
+      "lines": [
+        {
+          "frame_end": 52,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax104r": {
+      "lines": [
+        {
+          "frame_end": 25,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax105r": {
+      "lines": [
+        {
+          "frame_end": 30,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax110r": {
+      "lines": [
+        {
+          "frame_end": 40,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax115r": {
+      "lines": [
+        {
+          "frame_end": 28,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax116r": {
+      "lines": [
+        {
+          "frame_end": 30,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax117r": {
+      "lines": [
+        {
+          "frame_end": 30,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax118r": {
+      "lines": [
+        {
+          "frame_end": 49,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax119r": {
+      "lines": [
+        {
+          "frame_end": 55,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax120r": {
+      "lines": [
+        {
+          "frame_end": 43,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax122r": {
+      "lines": [
+        {
+          "frame_end": 39,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax123r": {
+      "lines": [
+        {
+          "frame_end": 28,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax124r": {
+      "lines": [
+        {
+          "frame_end": 57,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax126r": {
+      "lines": [
+        {
+          "frame_end": 41,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax134r": {
+      "lines": [
+        {
+          "frame_end": 21,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax140r": {
+      "lines": [
+        {
+          "frame_end": 33,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax141r": {
+      "lines": [
+        {
+          "frame_end": 26,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax148r": {
+      "lines": [
+        {
+          "frame_end": 51,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax149r": {
+      "lines": [
+        {
+          "frame_end": 25,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax151r": {
+      "lines": [
+        {
+          "frame_end": 33,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax152r": {
+      "lines": [
+        {
+          "frame_end": 38,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax153r": {
+      "lines": [
+        {
+          "frame_end": 23,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax154r": {
+      "lines": [
+        {
+          "frame_end": 45,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax155r": {
+      "lines": [
+        {
+          "frame_end": 55,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax156r": {
+      "lines": [
+        {
+          "frame_end": 45,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax157r": {
+      "lines": [
+        {
+          "frame_end": 36,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax158r": {
+      "lines": [
+        {
+          "frame_end": 36,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax163r": {
+      "lines": [
+        {
+          "frame_end": 24,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax165r": {
+      "lines": [
+        {
+          "frame_end": 61,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax166r": {
+      "lines": [
+        {
+          "frame_end": 61,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax167r": {
+      "lines": [
+        {
+          "frame_end": 61,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax168r": {
+      "lines": [
+        {
+          "frame_end": 78,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax169r": {
+      "lines": [
+        {
+          "frame_end": 52,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax170r": {
+      "lines": [
+        {
+          "frame_end": 54,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax171r": {
+      "lines": [
+        {
+          "frame_end": 52,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax172r": {
+      "lines": [
+        {
+          "frame_end": 84,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax173r": {
+      "lines": [
+        {
+          "frame_end": 49,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax174r": {
+      "lines": [
+        {
+          "frame_end": 68,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax175r": {
+      "lines": [
+        {
+          "frame_end": 68,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax176r": {
+      "lines": [
+        {
+          "frame_end": 52,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax177r": {
+      "lines": [
+        {
+          "frame_end": 35,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax178r": {
+      "lines": [
+        {
+          "frame_end": 60,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax179r": {
+      "lines": [
+        {
+          "frame_end": 42,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax180r": {
+      "lines": [
+        {
+          "frame_end": 37,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax181r": {
+      "lines": [
+        {
+          "frame_end": 68,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax182r": {
+      "lines": [
+        {
+          "frame_end": 28,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax183r": {
+      "lines": [
+        {
+          "frame_end": 67,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax184r": {
+      "lines": [
+        {
+          "frame_end": 72,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax185r": {
+      "lines": [
+        {
+          "frame_end": 34,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax186r": {
+      "lines": [
+        {
+          "frame_end": 51,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax187r": {
+      "lines": [
+        {
+          "frame_end": 55,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax188r": {
+      "lines": [
+        {
+          "frame_end": 45,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax189r": {
+      "lines": [
+        {
+          "frame_end": 50,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax190r": {
+      "lines": [
+        {
+          "frame_end": 47,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax191r": {
+      "lines": [
+        {
+          "frame_end": 37,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax192r": {
+      "lines": [
+        {
+          "frame_end": 75,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax193r": {
+      "lines": [
+        {
+          "frame_end": 60,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax194r": {
+      "lines": [
+        {
+          "frame_end": 33,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax195r": {
+      "lines": [
+        {
+          "frame_end": 30,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax196r": {
+      "lines": [
+        {
+          "frame_end": 32,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax197r": {
+      "lines": [
+        {
+          "frame_end": 67,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax198r": {
+      "lines": [
+        {
+          "frame_end": 33,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax199r": {
+      "lines": [
+        {
+          "frame_end": 31,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax200r": {
+      "lines": [
+        {
+          "frame_end": 38,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax201r": {
+      "lines": [
+        {
+          "frame_end": 33,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax202r": {
+      "lines": [
+        {
+          "frame_end": 35,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax203r": {
+      "lines": [
+        {
+          "frame_end": 35,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax204r": {
+      "lines": [
+        {
+          "frame_end": 42,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax205r": {
+      "lines": [
+        {
+          "frame_end": 58,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax206r": {
+      "lines": [
+        {
+          "frame_end": 35,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax207r": {
+      "lines": [
+        {
+          "frame_end": 32,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax208r": {
+      "lines": [
+        {
+          "frame_end": 78,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax209r": {
+      "lines": [
+        {
+          "frame_end": 26,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax210r": {
+      "lines": [
+        {
+          "frame_end": 26,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax211r": {
+      "lines": [
+        {
+          "frame_end": 46,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax212r": {
+      "lines": [
+        {
+          "frame_end": 27,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax213r": {
+      "lines": [
+        {
+          "frame_end": 49,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax214r": {
+      "lines": [
+        {
+          "frame_end": 40,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax215r": {
+      "lines": [
+        {
+          "frame_end": 34,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax216r": {
+      "lines": [
+        {
+          "frame_end": 34,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax217r": {
+      "lines": [
+        {
+          "frame_end": 25,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax218r": {
+      "lines": [
+        {
+          "frame_end": 30,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax219r": {
+      "lines": [
+        {
+          "frame_end": 32,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax220r": {
+      "lines": [
+        {
+          "frame_end": 29,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax221r": {
+      "lines": [
+        {
+          "frame_end": 23,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax222r": {
+      "lines": [
+        {
+          "frame_end": 42,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax223r": {
+      "lines": [
+        {
+          "frame_end": 33,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax224r": {
+      "lines": [
+        {
+          "frame_end": 42,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax226r": {
+      "lines": [
+        {
+          "frame_end": 63,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax227r": {
+      "lines": [
+        {
+          "frame_end": 52,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax228r": {
+      "lines": [
+        {
+          "frame_end": 33,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax229r": {
+      "lines": [
+        {
+          "frame_end": 66,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax230r": {
+      "lines": [
+        {
+          "frame_end": 45,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax231r": {
+      "lines": [
+        {
+          "frame_end": 31,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax232r": {
+      "lines": [
+        {
+          "frame_end": 48,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax233r": {
+      "lines": [
+        {
+          "frame_end": 38,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax234r": {
+      "lines": [
+        {
+          "frame_end": 51,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax235r": {
+      "lines": [
+        {
+          "frame_end": 61,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax236r": {
+      "lines": [
+        {
+          "frame_end": 45,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax237r": {
+      "lines": [
+        {
+          "frame_end": 41,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax238r": {
+      "lines": [
+        {
+          "frame_end": 32,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax239r": {
+      "lines": [
+        {
+          "frame_end": 32,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax240r": {
+      "lines": [
+        {
+          "frame_end": 50,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax241r": {
+      "lines": [
+        {
+          "frame_end": 69,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax242r": {
+      "lines": [
+        {
+          "frame_end": 26,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax243r": {
+      "lines": [
+        {
+          "frame_end": 28,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax244r": {
+      "lines": [
+        {
+          "frame_end": 47,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax245r": {
+      "lines": [
+        {
+          "frame_end": 30,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax246r": {
+      "lines": [
+        {
+          "frame_end": 33,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax247r": {
+      "lines": [
+        {
+          "frame_end": 38,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax248r": {
+      "lines": [
+        {
+          "frame_end": 23,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax249r": {
+      "lines": [
+        {
+          "frame_end": 51,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax250r": {
+      "lines": [
+        {
+          "frame_end": 25,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax251r": {
+      "lines": [
+        {
+          "frame_end": 36,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax252r": {
+      "lines": [
+        {
+          "frame_end": 65,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax253r": {
+      "lines": [
+        {
+          "frame_end": 43,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax255r": {
+      "lines": [
+        {
+          "frame_end": 39,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax257r": {
+      "lines": [
+        {
+          "frame_end": 36,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax258r": {
+      "lines": [
+        {
+          "frame_end": 57,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax259r": {
+      "lines": [
+        {
+          "frame_end": 37,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax260r": {
+      "lines": [
+        {
+          "frame_end": 50,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax261r": {
+      "lines": [
+        {
+          "frame_end": 40,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax262r": {
+      "lines": [
+        {
+          "frame_end": 35,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax263r": {
+      "lines": [
+        {
+          "frame_end": 54,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax264r": {
+      "lines": [
+        {
+          "frame_end": 29,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax265r": {
+      "lines": [
+        {
+          "frame_end": 41,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax266r": {
+      "lines": [
+        {
+          "frame_end": 27,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax267r": {
+      "lines": [
+        {
+          "frame_end": 41,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax268r": {
+      "lines": [
+        {
+          "frame_end": 57,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax269r": {
+      "lines": [
+        {
+          "frame_end": 41,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax270r": {
+      "lines": [
+        {
+          "frame_end": 43,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax271r": {
+      "lines": [
+        {
+          "frame_end": 41,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax272r": {
+      "lines": [
+        {
+          "frame_end": 48,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax273r": {
+      "lines": [
+        {
+          "frame_end": 36,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax274r": {
+      "lines": [
+        {
+          "frame_end": 60,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax275r": {
+      "lines": [
+        {
+          "frame_end": 41,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax276r": {
+      "lines": [
+        {
+          "frame_end": 46,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax277r": {
+      "lines": [
+        {
+          "frame_end": 50,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax278r": {
+      "lines": [
+        {
+          "frame_end": 35,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax279r": {
+      "lines": [
+        {
+          "frame_end": 58,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax280r": {
+      "lines": [
+        {
+          "frame_end": 45,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax281r": {
+      "lines": [
+        {
+          "frame_end": 61,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax282r": {
+      "lines": [
+        {
+          "frame_end": 35,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax283r": {
+      "lines": [
+        {
+          "frame_end": 74,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax284r": {
+      "lines": [
+        {
+          "frame_end": 38,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax285r": {
+      "lines": [
+        {
+          "frame_end": 38,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax286r": {
+      "lines": [
+        {
+          "frame_end": 43,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax287r": {
+      "lines": [
+        {
+          "frame_end": 35,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax288r": {
+      "lines": [
+        {
+          "frame_end": 33,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax289r": {
+      "lines": [
+        {
+          "frame_end": 46,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax290r": {
+      "lines": [
+        {
+          "frame_end": 43,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax291r": {
+      "lines": [
+        {
+          "frame_end": 28,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax292r": {
+      "lines": [
+        {
+          "frame_end": 50,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax293r": {
+      "lines": [
+        {
+          "frame_end": 43,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax294r": {
+      "lines": [
+        {
+          "frame_end": 45,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax295r": {
+      "lines": [
+        {
+          "frame_end": 37,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax296r": {
+      "lines": [
+        {
+          "frame_end": 34,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax297r": {
+      "lines": [
+        {
+          "frame_end": 38,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax298r": {
+      "lines": [
+        {
+          "frame_end": 60,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax299r": {
+      "lines": [
+        {
+          "frame_end": 38,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax300r": {
+      "lines": [
+        {
+          "frame_end": 43,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax301r": {
+      "lines": [
+        {
+          "frame_end": 47,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax302r": {
+      "lines": [
+        {
+          "frame_end": 43,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax303r": {
+      "lines": [
+        {
+          "frame_end": 25,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax304r": {
+      "lines": [
+        {
+          "frame_end": 33,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax305r": {
+      "lines": [
+        {
+          "frame_end": 40,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax306r": {
+      "lines": [
+        {
+          "frame_end": 35,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax307r": {
+      "lines": [
+        {
+          "frame_end": 40,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax308r": {
+      "lines": [
+        {
+          "frame_end": 46,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax309r": {
+      "lines": [
+        {
+          "frame_end": 49,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax311r": {
+      "lines": [
+        {
+          "frame_end": 18,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax312r": {
+      "lines": [
+        {
+          "frame_end": 26,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax313r": {
+      "lines": [
+        {
+          "frame_end": 45,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax314r": {
+      "lines": [
+        {
+          "frame_end": 39,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax315r": {
+      "lines": [
+        {
+          "frame_end": 70,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax316r": {
+      "lines": [
+        {
+          "frame_end": 46,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax317r": {
+      "lines": [
+        {
+          "frame_end": 67,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax318r": {
+      "lines": [
+        {
+          "frame_end": 35,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax319r": {
+      "lines": [
+        {
+          "frame_end": 35,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax320r": {
+      "lines": [
+        {
+          "frame_end": 45,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax321r": {
+      "lines": [
+        {
+          "frame_end": 19,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax325r": {
+      "lines": [
+        {
+          "frame_end": 25,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax326r": {
+      "lines": [
+        {
+          "frame_end": 25,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax327r": {
+      "lines": [
+        {
+          "frame_end": 24,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax328r": {
+      "lines": [
+        {
+          "frame_end": 35,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax329r": {
+      "lines": [
+        {
+          "frame_end": 40,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax330r": {
+      "lines": [
+        {
+          "frame_end": 37,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax331r": {
+      "lines": [
+        {
+          "frame_end": 39,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax332r": {
+      "lines": [
+        {
+          "frame_end": 36,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax333r": {
+      "lines": [
+        {
+          "frame_end": 38,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax334r": {
+      "lines": [
+        {
+          "frame_end": 36,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax335r": {
+      "lines": [
+        {
+          "frame_end": 48,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax336r": {
+      "lines": [
+        {
+          "frame_end": 30,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax337r": {
+      "lines": [
+        {
+          "frame_end": 38,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax338r": {
+      "lines": [
+        {
+          "frame_end": 47,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax350r": {
+      "lines": [
+        {
+          "frame_end": 37,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax352r": {
+      "lines": [
+        {
+          "frame_end": 31,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax357r": {
+      "lines": [
+        {
+          "frame_end": 31,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax358r": {
+      "lines": [
+        {
+          "frame_end": 38,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax359r": {
+      "lines": [
+        {
+          "frame_end": 33,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax360r": {
+      "lines": [
+        {
+          "frame_end": 33,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax361r": {
+      "lines": [
+        {
+          "frame_end": 33,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax362r": {
+      "lines": [
+        {
+          "frame_end": 30,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax363r": {
+      "lines": [
+        {
+          "frame_end": 36,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax364r": {
+      "lines": [
+        {
+          "frame_end": 43,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax365r": {
+      "lines": [
+        {
+          "frame_end": 47,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax366r": {
+      "lines": [
+        {
+          "frame_end": 48,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax367r": {
+      "lines": [
+        {
+          "frame_end": 32,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax368r": {
+      "lines": [
+        {
+          "frame_end": 49,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax369r": {
+      "lines": [
+        {
+          "frame_end": 24,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax370r": {
+      "lines": [
+        {
+          "frame_end": 37,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax371r": {
+      "lines": [
+        {
+          "frame_end": 53,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax372r": {
+      "lines": [
+        {
+          "frame_end": 60,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax373r": {
+      "lines": [
+        {
+          "frame_end": 48,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax374r": {
+      "lines": [
+        {
+          "frame_end": 42,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax375r": {
+      "lines": [
+        {
+          "frame_end": 73,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax376r": {
+      "lines": [
+        {
+          "frame_end": 45,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax377r": {
+      "lines": [
+        {
+          "frame_end": 50,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax378r": {
+      "lines": [
+        {
+          "frame_end": 38,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax379r": {
+      "lines": [
+        {
+          "frame_end": 46,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax380r": {
+      "lines": [
+        {
+          "frame_end": 67,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax381r": {
+      "lines": [
+        {
+          "frame_end": 29,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax382r": {
+      "lines": [
+        {
+          "frame_end": 44,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax383r": {
+      "lines": [
+        {
+          "frame_end": 29,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax384r": {
+      "lines": [
+        {
+          "frame_end": 33,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax385r": {
+      "lines": [
+        {
+          "frame_end": 45,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax386r": {
+      "lines": [
+        {
+          "frame_end": 27,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax387r": {
+      "lines": [
+        {
+          "frame_end": 56,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax388r": {
+      "lines": [
+        {
+          "frame_end": 30,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax389r": {
+      "lines": [
+        {
+          "frame_end": 34,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax390r": {
+      "lines": [
+        {
+          "frame_end": 28,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax391r": {
+      "lines": [
+        {
+          "frame_end": 59,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax392r": {
+      "lines": [
+        {
+          "frame_end": 45,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax393r": {
+      "lines": [
+        {
+          "frame_end": 29,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax394r": {
+      "lines": [
+        {
+          "frame_end": 37,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax395r": {
+      "lines": [
+        {
+          "frame_end": 37,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax396r": {
+      "lines": [
+        {
+          "frame_end": 33,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax397r": {
+      "lines": [
+        {
+          "frame_end": 35,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax398r": {
+      "lines": [
+        {
+          "frame_end": 51,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax399r": {
+      "lines": [
+        {
+          "frame_end": 35,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax400r": {
+      "lines": [
+        {
+          "frame_end": 31,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax401r": {
+      "lines": [
+        {
+          "frame_end": 37,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax406r": {
+      "lines": [
+        {
+          "frame_end": 30,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax407r": {
+      "lines": [
+        {
+          "frame_end": 23,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax408r": {
+      "lines": [
+        {
+          "frame_end": 48,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax411r": {
+      "lines": [
+        {
+          "frame_end": 33,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax412r": {
+      "lines": [
+        {
+          "frame_end": 33,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax415r": {
+      "lines": [
+        {
+          "frame_end": 23,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax417r": {
+      "lines": [
+        {
+          "frame_end": 20,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax418r": {
+      "lines": [
+        {
+          "frame_end": 23,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax419r": {
+      "lines": [
+        {
+          "frame_end": 37,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax424r": {
+      "lines": [
+        {
+          "frame_end": 49,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax429r": {
+      "lines": [
+        {
+          "frame_end": 35,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax430r": {
+      "lines": [
+        {
+          "frame_end": 29,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax431r": {
+      "lines": [
+        {
+          "frame_end": 34,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax432r": {
+      "lines": [
+        {
+          "frame_end": 41,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax433r": {
+      "lines": [
+        {
+          "frame_end": 22,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax434r": {
+      "lines": [
+        {
+          "frame_end": 28,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax435r": {
+      "lines": [
+        {
+          "frame_end": 40,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax436r": {
+      "lines": [
+        {
+          "frame_end": 40,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "dax437r": {
+      "lines": [
+        {
+          "frame_end": 57,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "daxter"
+        }
+      ]
+    },
+    "gtb001": {
+      "lines": []
+    },
     "keit101r": {
       "lines": [
         {

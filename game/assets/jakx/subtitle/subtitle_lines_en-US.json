@@ -606,6 +606,823 @@
     "ash349r": [
       "You better watch out or I'm going to get them all."
     ],
+    "dax005r": [
+      "Jak, we've got to save Rayn!"
+    ],
+    "dax006r": [
+      "Get in there, Jak! Take out Razer!"
+    ],
+    "dax007r": [
+      "You got him!"
+    ],
+    "dax008r": [
+      "Yeah, all that dying stuff... what about that?",
+      "Make up your mind, lady!"
+    ],
+    "dax009r": [
+      "Ugh... I'm getting real sick, Jak.",
+      "Catch him soon or we're dead!"
+    ],
+    "dax010r": [
+      "It's over."
+    ],
+    "dax011r": [
+      "Ahh, the car's acting up! It's really vibrating!"
+    ],
+    "dax012": [
+      "Jak, don't forget, you can modify your vehicles",
+      "and really trick them out.",
+      "And I don't just mean in looks, you already got me for that.",
+      "I mean that you can add parts",
+      "that'll really make your racer scream around the track.",
+      "Well again, kind of like me."
+    ],
+    "dax013": [
+      "Yes! You can modify your car, Jak."
+    ],
+    "dax014": [
+      "Modify your vehicle, Jak."
+    ],
+    "dax104r": [
+      "No!"
+    ],
+    "dax105r": [
+      "Not good!"
+    ],
+    "dax110r": [
+      "Lose them, Jak, baby!"
+    ],
+    "dax115r": [
+      "Oh yeah!"
+    ],
+    "dax116r": [
+      "We win!"
+    ],
+    "dax117r": [
+      "You won!"
+    ],
+    "dax118r": [
+      "We win!"
+    ],
+    "dax119r": [
+      "One for the trophy case."
+    ],
+    "dax120r": [
+      "One for the record book."
+    ],
+    "dax122r": [
+      "It's in the bag, baby."
+    ],
+    "dax123r": [
+      "We got 'em!"
+    ],
+    "dax124r": [
+      "See you at the finish line, buddy!"
+    ],
+    "dax126r": [
+      "In the bag, baby!"
+    ],
+    "dax134r": [
+      "Look out!"
+    ],
+    "dax140r": [
+      "Eat concrete!"
+    ],
+    "dax141r": [
+      "Eat wall!"
+    ],
+    "dax148r": [
+      "Faster, Jak, faster!"
+    ],
+    "dax149r": [
+      "Speed up!"
+    ],
+    "dax151r": [
+      "Kiss the wall!"
+    ],
+    "dax152r": [
+      "Whoa, baby!"
+    ],
+    "dax153r": [
+      "We're hit!"
+    ],
+    "dax154r": [
+      "We're taking fire!"
+    ],
+    "dax155r": [
+      "Incoming!"
+    ],
+    "dax156r": [
+      "It's looking bad, Jak!"
+    ],
+    "dax157r": [
+      "We're almost out!"
+    ],
+    "dax158r": [
+      "We're on fire!"
+    ],
+    "dax163r": [
+      "Watch out!"
+    ],
+    "dax165r": [
+      "Red team is grab blue's flag."
+    ],
+    "dax166r": [
+      "Red team is drop blue's flag."
+    ],
+    "dax167r": [
+      "Blue flag returned to base."
+    ],
+    "dax168r": [
+      "Blue flag captured! Red team scores!"
+    ],
+    "dax169r": [
+      "Blue team is grab red's flag."
+    ],
+    "dax170r": [
+      "Blue team is drop red's flag."
+    ],
+    "dax171r": [
+      "Red flag returned to base."
+    ],
+    "dax172r": [
+      "Red flag captured! Blue team scores!"
+    ],
+    "dax173r": [
+      "This Ottsel is ready to race."
+    ],
+    "dax174r": [
+      "The Daxternator is ready to roll."
+    ],
+    "dax175r": [
+      "Orange Lightning is ready to race."
+    ],
+    "dax176r": [
+      "I'll show you all how it's done."
+    ],
+    "dax177r": [
+      "You ready to dance?"
+    ],
+    "dax178r": [
+      "The orange racer is on the line."
+    ],
+    "dax179r": [
+      "See Dax, run."
+    ],
+    "dax180r": [
+      "Let's get it on!"
+    ],
+    "dax181r": [
+      "You boys ready to be beat by an Ottsel?"
+    ],
+    "dax182r": [
+      "Let's do it."
+    ],
+    "dax183r": [
+      "The Naughty Ottsel is ready to roll."
+    ],
+    "dax184r": [
+      "This hot Ottsel is burning for a race."
+    ],
+    "dax185r": [
+      "The hunt is on."
+    ],
+    "dax186r": [
+      "Let's mix it up, boys."
+    ],
+    "dax187r": [
+      "Daxter is in the house."
+    ],
+    "dax188r": [
+      "Ready to get schooled?"
+    ],
+    "dax189r": [
+      "Think you can match with the orange?"
+    ],
+    "dax190r": [
+      "All right, let's race."
+    ],
+    "dax191r": [
+      "Good luck, everyone."
+    ],
+    "dax192r": [
+      "Gentlemen, start your engines."
+    ],
+    "dax193r": [
+      "Last one in is a rotten Ottsel."
+    ],
+    "dax194r": [
+      "Ready to race."
+    ],
+    "dax195r": [
+      "Let's do this."
+    ],
+    "dax196r": [
+      "Let's cruise."
+    ],
+    "dax197r": [
+      "All right, let's get it on!"
+    ],
+    "dax198r": [
+      "Race time!"
+    ],
+    "dax199r": [
+      "Let's scream!"
+    ],
+    "dax200r": [
+      "This is going to be fun!"
+    ],
+    "dax201r": [
+      "I'm ready to roll."
+    ],
+    "dax202r": [
+      "Here we go!"
+    ],
+    "dax203r": [
+      "Ready to rumble."
+    ],
+    "dax204r": [
+      "Watch my tail, baby!"
+    ],
+    "dax205r": [
+      "You ready to race a Precursor?"
+    ],
+    "dax206r": [
+      "Here we go, people."
+    ],
+    "dax207r": [
+      "Good luck, everyone."
+    ],
+    "dax208r": [
+      "The sidekick is going to kick some butt."
+    ],
+    "dax209r": [
+      "Out of the way!"
+    ],
+    "dax210r": [
+      "Move over!"
+    ],
+    "dax211r": [
+      "Bump and grind!"
+    ],
+    "dax212r": [
+      "How's that?"
+    ],
+    "dax213r": [
+      "Off the road you go."
+    ],
+    "dax214r": [
+      "Don't make me angry."
+    ],
+    "dax215r": [
+      "You feeling this?"
+    ],
+    "dax216r": [
+      "Move over, buddy."
+    ],
+    "dax217r": [
+      "Get clear!"
+    ],
+    "dax218r": [
+      "Want some more?"
+    ],
+    "dax219r": [
+      "Give it up."
+    ],
+    "dax220r": [
+      "Watch it!"
+    ],
+    "dax221r": [
+      "Get over!"
+    ],
+    "dax222r": [
+      "Move that pile of junk!"
+    ],
+    "dax223r": [
+      "Off the road!"
+    ],
+    "dax224r": [
+      "This is my track!"
+    ],
+    "dax226r": [
+      "Daxter screams through the pack."
+    ],
+    "dax227r": [
+      "Early bird gets the worm."
+    ],
+    "dax228r": [
+      "Watch it, turkey!"
+    ],
+    "dax229r": [
+      "Oh, you have egg on your face."
+    ],
+    "dax230r": [
+      "Not so fast."
+    ],
+    "dax231r": [
+      "Rolling through."
+    ],
+    "dax232r": [
+      "And it's an orange blur."
+    ],
+    "dax233r": [
+      "Here comes lightning."
+    ],
+    "dax234r": [
+      "Orange lightning coming through."
+    ],
+    "dax235r": [
+      "The little hero smokes them all."
+    ],
+    "dax236r": [
+      "See you at the finish line!"
+    ],
+    "dax237r": [
+      "Daxter coming through!"
+    ],
+    "dax238r": [
+      "Coming through!"
+    ],
+    "dax239r": [
+      "Passing through!"
+    ],
+    "dax240r": [
+      "Here comes the Daxternator."
+    ],
+    "dax241r": [
+      "Sorry guys, I got a date at the finish line."
+    ],
+    "dax242r": [
+      "Move over!"
+    ],
+    "dax243r": [
+      "Out of my way!"
+    ],
+    "dax244r": [
+      "This is my race, people."
+    ],
+    "dax245r": [
+      "Stay clear!"
+    ],
+    "dax246r": [
+      "Kiss my tail!"
+    ],
+    "dax247r": [
+      "Is that your best?"
+    ],
+    "dax248r": [
+      "Look out!"
+    ],
+    "dax249r": [
+      "Say bye bye to Daxter!"
+    ],
+    "dax250r": [
+      "See ya!"
+    ],
+    "dax251r": [
+      "Slowpokes!"
+    ],
+    "dax252r": [
+      "I've seen furballs faster than you."
+    ],
+    "dax253r": [
+      "Out of my way, everyone!"
+    ],
+    "dax255r": [
+      "Don't make me angry."
+    ],
+    "dax257r": [
+      "You can't hurt me."
+    ],
+    "dax258r": [
+      "Here's some Orange Lightning for you."
+    ],
+    "dax259r": [
+      "Here's a little present."
+    ],
+    "dax260r": [
+      "Here's a little love from me."
+    ],
+    "dax261r": [
+      "Boom, baby!"
+    ],
+    "dax262r": [
+      "Here's one for ya!"
+    ],
+    "dax263r": [
+      "Oh yeah, this Ottsel's got you."
+    ],
+    "dax264r": [
+      "Did that hurt?"
+    ],
+    "dax265r": [
+      "Get your tail waxed."
+    ],
+    "dax266r": [
+      "Eat this!"
+    ],
+    "dax267r": [
+      "I got you now!"
+    ],
+    "dax268r": [
+      "Here's a rocket where it counts."
+    ],
+    "dax269r": [
+      "Eat my hairball!"
+    ],
+    "dax270r": [
+      "Oh yeah, that had to hurt."
+    ],
+    "dax271r": [
+      "Wham, bam, baby!"
+    ],
+    "dax272r": [
+      "Right up the ol' pipes."
+    ],
+    "dax273r": [
+      "Sleep tight, buddy."
+    ],
+    "dax274r": [
+      "Here's a little pain from the little one."
+    ],
+    "dax275r": [
+      "Here's a little smack."
+    ],
+    "dax276r": [
+      "Want some smackdown?"
+    ],
+    "dax277r": [
+      "Oh, you want some more."
+    ],
+    "dax278r": [
+      "You want a little of this?"
+    ],
+    "dax279r": [
+      "I got more where that came from!"
+    ],
+    "dax280r": [
+      "Don't mess with the Ottsel."
+    ],
+    "dax281r": [
+      "Sorry, but that's the way it's played."
+    ],
+    "dax282r": [
+      "Here's a little pain."
+    ],
+    "dax283r": [
+      "That's why they call me the Daxternator."
+    ],
+    "dax284r": [
+      "This one's for you."
+    ],
+    "dax285r": [
+      "Say good night, buddy."
+    ],
+    "dax286r": [
+      "Fire in the hole!"
+    ],
+    "dax287r": [
+      "Here's a mine for you."
+    ],
+    "dax288r": [
+      "Have a mine, buddy."
+    ],
+    "dax289r": [
+      "Have a mine from ol' Daxter."
+    ],
+    "dax290r": [
+      "Here's a little present for you."
+    ],
+    "dax291r": [
+      "No!"
+    ],
+    "dax292r": [
+      "Ahh, I'm taking hits!"
+    ],
+    "dax293r": [
+      "My tail's on fire!"
+    ],
+    "dax294r": [
+      "You singed my whiskers!"
+    ],
+    "dax295r": [
+      "Incoming!"
+    ],
+    "dax296r": [
+      "Now I'm in trouble."
+    ],
+    "dax297r": [
+      "I'm dying here!"
+    ],
+    "dax298r": [
+      "Geesh, should stop being a sidekick."
+    ],
+    "dax299r": [
+      "Is this Ottsel season?"
+    ],
+    "dax300r": [
+      "Got my butt shaved there."
+    ],
+    "dax301r": [
+      "I lost some fur on that one."
+    ],
+    "dax302r": [
+      "Not looking good."
+    ],
+    "dax303r": [
+      "Not good."
+    ],
+    "dax304r": [
+      "Bad! Bad!"
+    ],
+    "dax305r": [
+      "I'm getting rocked here!"
+    ],
+    "dax306r": [
+      "My fur's burning!"
+    ],
+    "dax307r": [
+      "I smell burnt Ottsel."
+    ],
+    "dax308r": [
+      "Hey, watch where you're sticking that thing."
+    ],
+    "dax309r": [
+      "I'm getting cut down to size."
+    ],
+    "dax311r": [
+      "Damn!"
+    ],
+    "dax312r": [
+      "Whatever!"
+    ],
+    "dax313r": [
+      "I'm a bright orange target!"
+    ],
+    "dax314r": [
+      "Turn and burn, baby!"
+    ],
+    "dax315r": [
+      "Okay, now you've really pissed me off."
+    ],
+    "dax316r": [
+      "You want some bad Ottsel?"
+    ],
+    "dax317r": [
+      "Don't make me get Precursor on your butt."
+    ],
+    "dax318r": [
+      "Now I'm hurting."
+    ],
+    "dax319r": [
+      "Wooh, that hurt."
+    ],
+    "dax320r": [
+      "That's going to leave a mark."
+    ],
+    "dax321r": [
+      "No!"
+    ],
+    "dax325r": [
+      "Not good!"
+    ],
+    "dax326r": [
+      "Not again!"
+    ],
+    "dax327r": [
+      "Please!"
+    ],
+    "dax328r": [
+      "I think I broke my tail."
+    ],
+    "dax329r": [
+      "That broke a few whiskers."
+    ],
+    "dax330r": [
+      "That cracked my butt."
+    ],
+    "dax331r": [
+      "Now I'm upset!"
+    ],
+    "dax332r": [
+      "My tail's bent!"
+    ],
+    "dax333r": [
+      "I'll get you for that!"
+    ],
+    "dax334r": [
+      "Pile of junk!"
+    ],
+    "dax335r": [
+      "Not another wipeout!"
+    ],
+    "dax336r": [
+      "You're mine!"
+    ],
+    "dax337r": [
+      "Say good night, egghead."
+    ],
+    "dax338r": [
+      "Here's a little something for you."
+    ],
+    "dax350r": [
+      "Ottsels can fly!"
+    ],
+    "dax352r": [
+      "Pick a lane, buddy."
+    ],
+    "dax357r": [
+      "One lap finished."
+    ],
+    "dax358r": [
+      "Another lap in the books."
+    ],
+    "dax359r": [
+      "Another lap down."
+    ],
+    "dax360r": [
+      "Another lap over."
+    ],
+    "dax361r": [
+      "One lap to go."
+    ],
+    "dax362r": [
+      "Last lap!"
+    ],
+    "dax363r": [
+      "Final lap!"
+    ],
+    "dax364r": [
+      "We're on to the final lap."
+    ],
+    "dax365r": [
+      "Only one more to go."
+    ],
+    "dax366r": [
+      "This is it, last lap!"
+    ],
+    "dax367r": [
+      "To the finish!"
+    ],
+    "dax368r": [
+      "I did it, I won!"
+    ],
+    "dax369r": [
+      "I won!"
+    ],
+    "dax370r": [
+      "Daxter rules!"
+    ],
+    "dax371r": [
+      "Orange Lightning wins again!"
+    ],
+    "dax372r": [
+      "Another win for Orange Lightning!"
+    ],
+    "dax373r": [
+      "The Ottsel wins in style!"
+    ],
+    "dax374r": [
+      "This is too easy."
+    ],
+    "dax375r": [
+      "I win! Why am I not surprised?"
+    ],
+    "dax376r": [
+      "Top dog again."
+    ],
+    "dax377r": [
+      "I'm king of the world!"
+    ],
+    "dax378r": [
+      "You all lose."
+    ],
+    "dax379r": [
+      "Winner by a whisker."
+    ],
+    "dax380r": [
+      "I win! Everyone worship me."
+    ],
+    "dax381r": [
+      "We win!"
+    ],
+    "dax382r": [
+      "This Ottsel wins again!"
+    ],
+    "dax383r": [
+      "I win again!"
+    ],
+    "dax384r": [
+      "Now I'm happy!"
+    ],
+    "dax385r": [
+      "Bring on the cheers!"
+    ],
+    "dax386r": [
+      "My win!"
+    ],
+    "dax387r": [
+      "Oh yeah, I beat the best!"
+    ],
+    "dax388r": [
+      "I win again!"
+    ],
+    "dax389r": [
+      "I lost."
+    ],
+    "dax390r": [
+      "No!"
+    ],
+    "dax391r": [
+      "That knocks a notch off my tail."
+    ],
+    "dax392r": [
+      "Hey, you must have cheated!"
+    ],
+    "dax393r": [
+      "Let's go again!"
+    ],
+    "dax394r": [
+      "Ooh, it was close!"
+    ],
+    "dax395r": [
+      "Another loss."
+    ],
+    "dax396r": [
+      "Not again!"
+    ],
+    "dax397r": [
+      "Another failure!"
+    ],
+    "dax398r": [
+      "Fine, fine, let's go again."
+    ],
+    "dax399r": [
+      "Let's go again, buddy."
+    ],
+    "dax400r": [
+      "Maybe this time."
+    ],
+    "dax401r": [
+      "I lost another one."
+    ],
+    "dax406r": [
+      "He's history."
+    ],
+    "dax407r": [
+      "Nice shooting!"
+    ],
+    "dax408r": [
+      "Keep your guns a blazing."
+    ],
+    "dax411r": [
+      "You're too slow."
+    ],
+    "dax412r": [
+      "Rock and roll!"
+    ],
+    "dax415r": [
+      "Look out!"
+    ],
+    "dax417r": [
+      "Move up!"
+    ],
+    "dax418r": [
+      "Keep going!"
+    ],
+    "dax419r": [
+      "Faster! Faster!"
+    ],
+    "dax424r": [
+      "See Jak? I can race."
+    ],
+    "dax429r": [
+      "Okay, that's mine."
+    ],
+    "dax430r": [
+      "I'll take that."
+    ],
+    "dax431r": [
+      "One more for me."
+    ],
+    "dax432r": [
+      "Woo, I'm going to get them all."
+    ],
+    "dax433r": [
+      "Mine too!"
+    ],
+    "dax434r": [
+      "More for me!"
+    ],
+    "dax435r": [
+      "Daxter gets another one."
+    ],
+    "dax436r": [
+      "Daxter gets another one."
+    ],
+    "dax437r": [
+      "Greed is one of my virtues."
+    ],
     "keit101r": [
       "It's been a while since you've raced, Jak.",
       "So let's take your vehicle out on a track",
