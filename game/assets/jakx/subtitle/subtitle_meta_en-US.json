@@ -11,15 +11,15 @@
           "speaker": "keira"
         },
         {
-          "frame_end": 94,
+          "frame_end": 108,
           "frame_start": 50,
           "merge": false,
           "offscreen": true,
           "speaker": "keira"
         },
         {
-          "frame_end": 157,
-          "frame_start": 95,
+          "frame_end": 160,
+          "frame_start": 109,
           "merge": false,
           "offscreen": true,
           "speaker": "keira"
@@ -36,7 +36,7 @@
           "speaker": "keira"
         },
         {
-          "frame_end": 117,
+          "frame_end": 127,
           "frame_start": 68,
           "merge": false,
           "offscreen": true,
@@ -44,7 +44,7 @@
         },
         {
           "frame_end": 178,
-          "frame_start": 118,
+          "frame_start": 128,
           "merge": false,
           "offscreen": true,
           "speaker": "keira"
@@ -61,7 +61,7 @@
           "speaker": "keira"
         },
         {
-          "frame_end": 132,
+          "frame_end": 138,
           "frame_start": 56,
           "merge": false,
           "offscreen": true,
@@ -86,15 +86,15 @@
           "speaker": "keira"
         },
         {
-          "frame_end": 132,
+          "frame_end": 117,
           "frame_start": 94,
           "merge": false,
           "offscreen": true,
           "speaker": "keira"
         },
         {
-          "frame_end": 185,
-          "frame_start": 133,
+          "frame_end": 189,
+          "frame_start": 118,
           "merge": false,
           "offscreen": true,
           "speaker": "keira"
@@ -122,7 +122,7 @@
     "keit106r": {
       "lines": [
         {
-          "frame_end": 32,
+          "frame_end": 34,
           "frame_start": 0,
           "merge": false,
           "offscreen": true,
@@ -133,7 +133,7 @@
     "keit107r": {
       "lines": [
         {
-          "frame_end": 34,
+          "frame_end": 52,
           "frame_start": 0,
           "merge": false,
           "offscreen": true,
@@ -141,13 +141,13 @@
         },
         {
           "frame_end": 86,
-          "frame_start": 35,
+          "frame_start": 53,
           "merge": false,
           "offscreen": true,
           "speaker": "keira"
         },
         {
-          "frame_end": 124,
+          "frame_end": 125,
           "frame_start": 87,
           "merge": false,
           "offscreen": true,
@@ -165,7 +165,7 @@
           "speaker": "keira"
         },
         {
-          "frame_end": 112,
+          "frame_end": 113,
           "frame_start": 64,
           "merge": false,
           "offscreen": true,
@@ -176,15 +176,8 @@
     "keit109r": {
       "lines": [
         {
-          "frame_end": 38,
-          "frame_start": 0,
-          "merge": false,
-          "offscreen": true,
-          "speaker": "keira"
-        },
-        {
           "frame_end": 85,
-          "frame_start": 39,
+          "frame_start": 0,
           "merge": false,
           "offscreen": true,
           "speaker": "keira"
@@ -204,7 +197,7 @@
           "speaker": "keira"
         },
         {
-          "frame_end": 230,
+          "frame_end": 233,
           "frame_start": 176,
           "merge": false,
           "offscreen": true,
@@ -222,15 +215,15 @@
           "speaker": "keira"
         },
         {
-          "frame_end": 115,
+          "frame_end": 139,
           "frame_start": 70,
           "merge": false,
           "offscreen": true,
           "speaker": "keira"
         },
         {
-          "frame_end": 168,
-          "frame_start": 116,
+          "frame_end": 170,
+          "frame_start": 140,
           "merge": false,
           "offscreen": true,
           "speaker": "keira"
@@ -251,7 +244,7 @@
     "keit112r": {
       "lines": [
         {
-          "frame_end": 26,
+          "frame_end": 30,
           "frame_start": 0,
           "merge": false,
           "offscreen": true,
@@ -262,7 +255,7 @@
     "keit113r": {
       "lines": [
         {
-          "frame_end": 38,
+          "frame_end": 39,
           "frame_start": 0,
           "merge": false,
           "offscreen": true,
@@ -308,7 +301,7 @@
           "speaker": "keira"
         },
         {
-          "frame_end": 253,
+          "frame_end": 254,
           "frame_start": 218,
           "merge": false,
           "offscreen": true,
@@ -319,7 +312,7 @@
     "keit115r": {
       "lines": [
         {
-          "frame_end": 22,
+          "frame_end": 23,
           "frame_start": 0,
           "merge": false,
           "offscreen": true,
@@ -351,7 +344,7 @@
           "speaker": "keira"
         },
         {
-          "frame_end": 192,
+          "frame_end": 191,
           "frame_start": 155,
           "merge": false,
           "offscreen": true,
@@ -380,15 +373,15 @@
     "keit118r": {
       "lines": [
         {
-          "frame_end": 55,
+          "frame_end": 53,
           "frame_start": 0,
           "merge": false,
           "offscreen": true,
           "speaker": "keira"
         },
         {
-          "frame_end": 118,
-          "frame_start": 56,
+          "frame_end": 117,
+          "frame_start": 54,
           "merge": false,
           "offscreen": true,
           "speaker": "keira"
@@ -405,7 +398,7 @@
           "speaker": "keira"
         },
         {
-          "frame_end": 163,
+          "frame_end": 164,
           "frame_start": 61,
           "merge": false,
           "offscreen": true,
@@ -416,7 +409,7 @@
     "keit120r": {
       "lines": [
         {
-          "frame_end": 48,
+          "frame_end": 63,
           "frame_start": 0,
           "merge": false,
           "offscreen": true,
@@ -424,7 +417,7 @@
         },
         {
           "frame_end": 110,
-          "frame_start": 49,
+          "frame_start": 64,
           "merge": false,
           "offscreen": true,
           "speaker": "keira"
@@ -434,7 +427,7 @@
     "keit121r": {
       "lines": [
         {
-          "frame_end": 85,
+          "frame_end": 89,
           "frame_start": 0,
           "merge": false,
           "offscreen": true,
@@ -445,7 +438,7 @@
     "keit122r": {
       "lines": [
         {
-          "frame_end": 56,
+          "frame_end": 57,
           "frame_start": 0,
           "merge": false,
           "offscreen": true,
@@ -456,22 +449,15 @@
     "keit123r": {
       "lines": [
         {
-          "frame_end": 23,
+          "frame_end": 68,
           "frame_start": 0,
           "merge": false,
           "offscreen": true,
           "speaker": "keira"
         },
         {
-          "frame_end": 75,
-          "frame_start": 24,
-          "merge": false,
-          "offscreen": true,
-          "speaker": "keira"
-        },
-        {
           "frame_end": 126,
-          "frame_start": 76,
+          "frame_start": 69,
           "merge": false,
           "offscreen": true,
           "speaker": "keira"
@@ -495,15 +481,8 @@
           "speaker": "keira"
         },
         {
-          "frame_end": 97,
-          "frame_start": 60,
-          "merge": false,
-          "offscreen": true,
-          "speaker": "keira"
-        },
-        {
           "frame_end": 142,
-          "frame_start": 98,
+          "frame_start": 60,
           "merge": false,
           "offscreen": true,
           "speaker": "keira"
@@ -523,15 +502,15 @@
           "speaker": "keira"
         },
         {
-          "frame_end": 309,
+          "frame_end": 324,
           "frame_start": 271,
           "merge": false,
           "offscreen": true,
           "speaker": "keira"
         },
         {
-          "frame_end": 359,
-          "frame_start": 310,
+          "frame_end": 361,
+          "frame_start": 325,
           "merge": false,
           "offscreen": true,
           "speaker": "keira"
@@ -541,7 +520,7 @@
     "keit125r": {
       "lines": [
         {
-          "frame_end": 63,
+          "frame_end": 66,
           "frame_start": 0,
           "merge": false,
           "offscreen": true,
@@ -552,7 +531,7 @@
     "keit126r": {
       "lines": [
         {
-          "frame_end": 39,
+          "frame_end": 50,
           "frame_start": 0,
           "merge": false,
           "offscreen": true,
@@ -560,13 +539,13 @@
         },
         {
           "frame_end": 87,
-          "frame_start": 40,
+          "frame_start": 51,
           "merge": false,
           "offscreen": true,
           "speaker": "keira"
         },
         {
-          "frame_end": 186,
+          "frame_end": 189,
           "frame_start": 88,
           "merge": false,
           "offscreen": true,
@@ -577,15 +556,15 @@
     "keit127r": {
       "lines": [
         {
-          "frame_end": 100,
+          "frame_end": 78,
           "frame_start": 0,
           "merge": false,
           "offscreen": true,
           "speaker": "keira"
         },
         {
-          "frame_end": 148,
-          "frame_start": 101,
+          "frame_end": 154,
+          "frame_start": 79,
           "merge": false,
           "offscreen": true,
           "speaker": "keira"
@@ -606,7 +585,7 @@
     "keit129r": {
       "lines": [
         {
-          "frame_end": 17,
+          "frame_end": 18,
           "frame_start": 0,
           "merge": false,
           "offscreen": true,
@@ -639,7 +618,7 @@
     "keit132r": {
       "lines": [
         {
-          "frame_end": 53,
+          "frame_end": 54,
           "frame_start": 0,
           "merge": false,
           "offscreen": true,
@@ -650,7 +629,7 @@
     "keit133r": {
       "lines": [
         {
-          "frame_end": 29,
+          "frame_end": 28,
           "frame_start": 0,
           "merge": false,
           "offscreen": true,
@@ -661,7 +640,7 @@
     "keit134r": {
       "lines": [
         {
-          "frame_end": 31,
+          "frame_end": 35,
           "frame_start": 0,
           "merge": false,
           "offscreen": true,
@@ -683,7 +662,7 @@
     "keit136r": {
       "lines": [
         {
-          "frame_end": 58,
+          "frame_end": 60,
           "frame_start": 0,
           "merge": false,
           "offscreen": true,
@@ -694,7 +673,7 @@
     "keit137r": {
       "lines": [
         {
-          "frame_end": 46,
+          "frame_end": 45,
           "frame_start": 0,
           "merge": false,
           "offscreen": true,
@@ -705,7 +684,7 @@
     "keit138r": {
       "lines": [
         {
-          "frame_end": 95,
+          "frame_end": 97,
           "frame_start": 0,
           "merge": false,
           "offscreen": true,
@@ -759,7 +738,7 @@
     "keit141r": {
       "lines": [
         {
-          "frame_end": 24,
+          "frame_end": 29,
           "frame_start": 0,
           "merge": false,
           "offscreen": true,
@@ -781,7 +760,7 @@
     "keit143r": {
       "lines": [
         {
-          "frame_end": 45,
+          "frame_end": 44,
           "frame_start": 0,
           "merge": false,
           "offscreen": true,
@@ -792,7 +771,7 @@
     "keit144r": {
       "lines": [
         {
-          "frame_end": 95,
+          "frame_end": 99,
           "frame_start": 0,
           "merge": false,
           "offscreen": true,
@@ -803,7 +782,7 @@
     "keit145r": {
       "lines": [
         {
-          "frame_end": 38,
+          "frame_end": 31,
           "frame_start": 0,
           "merge": false,
           "offscreen": true,
@@ -811,7 +790,7 @@
         },
         {
           "frame_end": 79,
-          "frame_start": 39,
+          "frame_start": 32,
           "merge": false,
           "offscreen": true,
           "speaker": "keira"
@@ -864,7 +843,7 @@
           "speaker": "keira"
         },
         {
-          "frame_end": 112,
+          "frame_end": 111,
           "frame_start": 59,
           "merge": false,
           "offscreen": true,
@@ -903,15 +882,8 @@
           "speaker": "keira"
         },
         {
-          "frame_end": 313,
-          "frame_start": 266,
-          "merge": false,
-          "offscreen": true,
-          "speaker": "keira"
-        },
-        {
           "frame_end": 367,
-          "frame_start": 314,
+          "frame_start": 266,
           "merge": false,
           "offscreen": true,
           "speaker": "keira"
@@ -938,7 +910,7 @@
           "speaker": "keira"
         },
         {
-          "frame_end": 647,
+          "frame_end": 654,
           "frame_start": 575,
           "merge": false,
           "offscreen": true,
@@ -949,7 +921,7 @@
     "keit150r": {
       "lines": [
         {
-          "frame_end": 31,
+          "frame_end": 32,
           "frame_start": 0,
           "merge": false,
           "offscreen": true,
@@ -960,7 +932,7 @@
     "keit151r": {
       "lines": [
         {
-          "frame_end": 34,
+          "frame_end": 41,
           "frame_start": 0,
           "merge": false,
           "offscreen": true,
@@ -982,22 +954,22 @@
     "keit153r": {
       "lines": [
         {
-          "frame_end": 41,
+          "frame_end": 45,
           "frame_start": 0,
           "merge": false,
           "offscreen": true,
           "speaker": "keira"
         },
         {
-          "frame_end": 81,
-          "frame_start": 42,
+          "frame_end": 87,
+          "frame_start": 46,
           "merge": false,
           "offscreen": true,
           "speaker": "keira"
         },
         {
           "frame_end": 165,
-          "frame_start": 82,
+          "frame_start": 88,
           "merge": false,
           "offscreen": true,
           "speaker": "keira"
@@ -1010,7 +982,7 @@
           "speaker": "keira"
         },
         {
-          "frame_end": 307,
+          "frame_end": 311,
           "frame_start": 240,
           "merge": false,
           "offscreen": true,
@@ -1021,7 +993,7 @@
     "keit154r": {
       "lines": [
         {
-          "frame_end": 39,
+          "frame_end": 47,
           "frame_start": 0,
           "merge": false,
           "offscreen": true,
@@ -1071,7 +1043,7 @@
     "keit156r": {
       "lines": [
         {
-          "frame_end": 67,
+          "frame_end": 68,
           "frame_start": 0,
           "merge": false,
           "offscreen": true,
@@ -1118,7 +1090,7 @@
           "speaker": "keira"
         },
         {
-          "frame_end": 87,
+          "frame_end": 88,
           "frame_start": 31,
           "merge": false,
           "offscreen": true,
@@ -1129,7 +1101,7 @@
     "keit160r": {
       "lines": [
         {
-          "frame_end": 35,
+          "frame_end": 46,
           "frame_start": 0,
           "merge": false,
           "offscreen": true,
@@ -1180,7 +1152,7 @@
     "keit164r": {
       "lines": [
         {
-          "frame_end": 65,
+          "frame_end": 80,
           "frame_start": 0,
           "merge": false,
           "offscreen": true,
@@ -1198,7 +1170,7 @@
           "speaker": "keira"
         },
         {
-          "frame_end": 140,
+          "frame_end": 142,
           "frame_start": 68,
           "merge": false,
           "offscreen": true,
@@ -1256,7 +1228,7 @@
           "speaker": "keira"
         },
         {
-          "frame_end": 150,
+          "frame_end": 152,
           "frame_start": 85,
           "merge": false,
           "offscreen": true,
@@ -1274,7 +1246,7 @@
           "speaker": "keira"
         },
         {
-          "frame_end": 102,
+          "frame_end": 114,
           "frame_start": 61,
           "merge": false,
           "offscreen": true,
@@ -1282,21 +1254,21 @@
         },
         {
           "frame_end": 145,
-          "frame_start": 103,
+          "frame_start": 115,
           "merge": false,
           "offscreen": true,
           "speaker": "keira"
         },
         {
-          "frame_end": 185,
+          "frame_end": 179,
           "frame_start": 146,
           "merge": false,
           "offscreen": true,
           "speaker": "keira"
         },
         {
-          "frame_end": 239,
-          "frame_start": 186,
+          "frame_end": 241,
+          "frame_start": 180,
           "merge": false,
           "offscreen": true,
           "speaker": "keira"
@@ -1320,7 +1292,7 @@
           "speaker": "keira"
         },
         {
-          "frame_end": 132,
+          "frame_end": 114,
           "frame_start": 94,
           "merge": false,
           "offscreen": true,
@@ -1328,7 +1300,7 @@
         },
         {
           "frame_end": 186,
-          "frame_start": 133,
+          "frame_start": 115,
           "merge": false,
           "offscreen": true,
           "speaker": "keira"
@@ -1359,7 +1331,7 @@
     "keit172r": {
       "lines": [
         {
-          "frame_end": 55,
+          "frame_end": 52,
           "frame_start": 0,
           "merge": false,
           "offscreen": true,
@@ -1367,28 +1339,28 @@
         },
         {
           "frame_end": 112,
-          "frame_start": 56,
+          "frame_start": 53,
           "merge": false,
           "offscreen": true,
           "speaker": "keira"
         },
         {
-          "frame_end": 157,
+          "frame_end": 151,
           "frame_start": 113,
           "merge": false,
           "offscreen": true,
           "speaker": "keira"
         },
         {
-          "frame_end": 186,
-          "frame_start": 158,
+          "frame_end": 200,
+          "frame_start": 152,
           "merge": false,
           "offscreen": true,
           "speaker": "keira"
         },
         {
           "frame_end": 270,
-          "frame_start": 187,
+          "frame_start": 201,
           "merge": false,
           "offscreen": true,
           "speaker": "keira"
@@ -1405,7 +1377,7 @@
     "keit173r": {
       "lines": [
         {
-          "frame_end": 55,
+          "frame_end": 52,
           "frame_start": 0,
           "merge": false,
           "offscreen": true,
@@ -1413,7 +1385,7 @@
         },
         {
           "frame_end": 112,
-          "frame_start": 56,
+          "frame_start": 53,
           "merge": false,
           "offscreen": true,
           "speaker": "keira"
@@ -1430,22 +1402,15 @@
     "keit174r": {
       "lines": [
         {
-          "frame_end": 23,
+          "frame_end": 68,
           "frame_start": 0,
           "merge": false,
           "offscreen": true,
           "speaker": "keira"
         },
         {
-          "frame_end": 75,
-          "frame_start": 24,
-          "merge": false,
-          "offscreen": true,
-          "speaker": "keira"
-        },
-        {
           "frame_end": 126,
-          "frame_start": 76,
+          "frame_start": 69,
           "merge": false,
           "offscreen": true,
           "speaker": "keira"
@@ -1458,7 +1423,7 @@
           "speaker": "keira"
         },
         {
-          "frame_end": 276,
+          "frame_end": 277,
           "frame_start": 208,
           "merge": false,
           "offscreen": true,
@@ -1480,7 +1445,7 @@
     "keit176r": {
       "lines": [
         {
-          "frame_end": 35,
+          "frame_end": 39,
           "frame_start": 0,
           "merge": false,
           "offscreen": true,
@@ -1582,7 +1547,7 @@
     "keit184r": {
       "lines": [
         {
-          "frame_end": 40,
+          "frame_end": 35,
           "frame_start": 0,
           "merge": false,
           "offscreen": true,
@@ -1590,7 +1555,7 @@
         },
         {
           "frame_end": 94,
-          "frame_start": 41,
+          "frame_start": 36,
           "merge": false,
           "offscreen": true,
           "speaker": "keira"
@@ -1600,7 +1565,7 @@
     "keit185r": {
       "lines": [
         {
-          "frame_end": 55,
+          "frame_end": 54,
           "frame_start": 0,
           "merge": false,
           "offscreen": true,
@@ -1611,7 +1576,7 @@
     "keit186r": {
       "lines": [
         {
-          "frame_end": 92,
+          "frame_end": 95,
           "frame_start": 0,
           "merge": false,
           "offscreen": true,
@@ -1662,8 +1627,15 @@
           "speaker": "keira"
         },
         {
-          "frame_end": 137,
+          "frame_end": 105,
           "frame_start": 44,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "keira"
+        },
+        {
+          "frame_end": 137,
+          "frame_start": 106,
           "merge": false,
           "offscreen": true,
           "speaker": "keira"
@@ -1695,7 +1667,7 @@
     "keit193r": {
       "lines": [
         {
-          "frame_end": 95,
+          "frame_end": 98,
           "frame_start": 0,
           "merge": false,
           "offscreen": true,
@@ -1706,7 +1678,7 @@
     "keit194r": {
       "lines": [
         {
-          "frame_end": 62,
+          "frame_end": 61,
           "frame_start": 0,
           "merge": false,
           "offscreen": true,
@@ -1717,15 +1689,15 @@
     "keit195r": {
       "lines": [
         {
-          "frame_end": 58,
+          "frame_end": 62,
           "frame_start": 0,
           "merge": false,
           "offscreen": true,
           "speaker": "keira"
         },
         {
-          "frame_end": 145,
-          "frame_start": 59,
+          "frame_end": 150,
+          "frame_start": 63,
           "merge": false,
           "offscreen": true,
           "speaker": "keira"
@@ -1753,7 +1725,7 @@
           "speaker": "keira"
         },
         {
-          "frame_end": 103,
+          "frame_end": 102,
           "frame_start": 51,
           "merge": false,
           "offscreen": true,
@@ -1764,7 +1736,7 @@
     "keit198r": {
       "lines": [
         {
-          "frame_end": 34,
+          "frame_end": 70,
           "frame_start": 0,
           "merge": false,
           "offscreen": true,
@@ -1772,7 +1744,7 @@
         },
         {
           "frame_end": 99,
-          "frame_start": 35,
+          "frame_start": 71,
           "merge": false,
           "offscreen": true,
           "speaker": "keira"
@@ -1796,7 +1768,7 @@
           "speaker": "keira"
         },
         {
-          "frame_end": 148,
+          "frame_end": 181,
           "frame_start": 98,
           "merge": false,
           "offscreen": true,
@@ -1804,7 +1776,7 @@
         },
         {
           "frame_end": 213,
-          "frame_start": 149,
+          "frame_start": 182,
           "merge": false,
           "offscreen": true,
           "speaker": "keira"
@@ -1814,7 +1786,7 @@
     "keit200r": {
       "lines": [
         {
-          "frame_end": 42,
+          "frame_end": 35,
           "frame_start": 0,
           "merge": false,
           "offscreen": true,
@@ -1822,7 +1794,7 @@
         },
         {
           "frame_end": 89,
-          "frame_start": 43,
+          "frame_start": 36,
           "merge": false,
           "offscreen": true,
           "speaker": "keira"
