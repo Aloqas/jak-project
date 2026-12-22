@@ -11,7 +11,7 @@
       "You remember the place, right?",
       "This city's seen its share of fighting",
       "but the streets are going to get even bloodier",
-      "when you mix it up today. ",
+      "when you mix it up today.",
       "Stay sharp and watch for laggers,",
       "they get you from behind before you know what hit you."
     ],
@@ -44,7 +44,7 @@
       "I know you can milk a ton of speed out of your ride.",
       "So get out there and rock and roll.",
       "The faster times will be all that people remember.",
-      "There are no points for slowpokes. "
+      "There are no points for slowpokes."
     ],
     "ash009r": [
       "We're not feeling so good here, Jak.",
@@ -349,7 +349,7 @@
       "Oh yeah, that had to hurt."
     ],
     "ash228r": [
-      "Wham, bam, thank you ma'am."
+      "Wham bam, thank you ma'am."
     ],
     "ash229r": [
       "Right in the kisser."
@@ -1034,7 +1034,7 @@
       "Oh yeah, that had to hurt."
     ],
     "dax271r": [
-      "Wham, bam, baby!"
+      "Wham bam, baby!"
     ],
     "dax272r": [
       "Right up the ol' pipes."
@@ -1444,7 +1444,7 @@
       "It was designed by a real masochist.",
       "Plenty of blind turns, tight spots,",
       "and head-to-head death corridors.",
-      "It's what we call in the business a ratings-rich environment. ",
+      "It's what we call in the business a ratings-rich environment.",
       "The people watch this sport to see the crashes,",
       "so get out there and fulfill their dreams."
     ],
@@ -2316,7 +2316,7 @@
       "Could I see that replay?"
     ],
     "gtb411r": [
-      "Wham, bam, baby!"
+      "Wham bam, baby!"
     ],
     "gtb412r": [
       "Right up the pipes!"
@@ -2364,7 +2364,7 @@
       "This one's for you!"
     ],
     "gtb427r": [
-      "Say goodnight, buddy!"
+      "Say good night, buddy!"
     ],
     "gtb428r": [
       "Fire in the hole!"
@@ -2698,21 +2698,21 @@
     ],
     "gtb583": [
       "Welcome to the first race of the season!",
-      "Let's see whose got the tread to win it all! "
+      "Let's see whose got the tread to win it all!"
     ],
     "gtb584": [
       "This is a Red Cup Grand Prix qualifying event.",
-      "Lots on the line here today! "
+      "Lots on the line here today!"
     ],
     "gtb585": [
       "It's another Red Cup Grand Prix qualifying event.",
       "This is a must win for anyone who wants to be a contender.",
-      "Is this exciting or what? "
+      "Is this exciting or what?"
     ],
     "gtb586": [
       "We're live at a Blue Cup Grand Prix qualifying event.",
       "This should prove to be a great race today!",
-      "Have the kiddies stay home from school and watch! "
+      "Have the kiddies stay home from school and watch!"
     ],
     "gtb587": [
       "Welcome to another Blue Cup Grand Prix qualifier.",
@@ -2787,7 +2787,7 @@
     ],
     "gtb603": [
       "And the first round is over.",
-      "Kleiver looks a little shaken out there, but not stirred! "
+      "Kleiver looks a little shaken out there, but not stirred!"
     ],
     "gtb604": [
       "And we're ready for the Yellow Cup Grand Prix!"
@@ -2848,7 +2848,7 @@
     "gtb617": [
       "Oh my! Jak has beaten Razer!",
       "That's going to ruin someone's day!",
-      "My guess? It's Razer. "
+      "My guess? It's Razer."
     ],
     "jak001r": [
       "Hang on, we're coming!"
@@ -3358,7 +3358,7 @@
       "This one's for you."
     ],
     "jak300r": [
-      "Say goodnight, buddy."
+      "Say good night, buddy."
     ],
     "jak301r": [
       "Fire in the hole!"
@@ -3868,7 +3868,7 @@
       "Waahoo!"
     ],
     "kaed164r": [
-      "One lap finished. "
+      "One lap finished."
     ],
     "kaed165r": [
       "Another lap in the books."
@@ -3962,6 +3962,948 @@
     ],
     "kaed195r": [
       "Do I bug you?"
+    ],
+    "kei003": [
+      "This is a Kras City street track. It's fast and tight here.",
+      "Watch out for hard turns and dead ends.",
+      "Use your Red Eco weapons to lay a few surprises on the track.",
+      "Keep moving hard and keep the competition down,",
+      "or you'll be roadkill.",
+      "Take it to the streets, Jak!"
+    ],
+    "kei006": [
+      "This is a cross-track race, Jak.",
+      "You'll be touring through Haven City and the jungle on this one.",
+      "The added complexity will require new strategies",
+      "to keep ahead of the competition.",
+      "Great speed will help, but then so will weapons."
+    ],
+    "kei007": [
+      "Okay, Jak. This is gonna be a tough race.",
+      "The track here gets very tricky.",
+      "Find your fastest lines and watch those turns.",
+      "Slide in and turbo out, and you'll smoke the competition."
+    ],
+    "kei009": [
+      "This is another tough race, Jak.",
+      "Just remember to turbo when you can",
+      "and keep your racer pointed down track.",
+      "If the race gets tight then go to guns,",
+      "there are no points for the slow drivers."
+    ],
+    "kei010": [
+      "This is a tricky ice track.",
+      "The traction can get a bit loose out there, so watch out.",
+      "Stay frosty or this track will really bite you.",
+      "Watch your lines and use turbos to clean up a bad turn entry.",
+      "Okay Jak, go ice the competition!"
+    ],
+    "kei011": [
+      "This is the snow track, and it's a real test.",
+      "There'll be lots of terrain changes here",
+      "so be careful and stay sharp.",
+      "Remember to keep high in the banks",
+      "or you'll drop into the icy water below.",
+      "If you don't use weapons, it'll be a cold day in hell before you win.",
+      "Use 'em or lose 'em, Jak!"
+    ],
+    "kei012": [
+      "This is a race through the streets of Spargus City.",
+      "Watch for jumps to get added boosts,",
+      "and keep an eye out for shortcuts.",
+      "There'll be lots of obstacles on this track,",
+      "so stay sharp and avoid costly collisions.",
+      "Go waste 'em Jak!"
+    ],
+    "kei013": [
+      "Back in the Wasteland, Jak!",
+      "This track goes between Spargus City and the canyon.",
+      "Use any jumps to your advantage.",
+      "Remember, getting air means getting speed boosts.",
+      "Watch out for rocks and other obstacles.",
+      "If you want to win this race,",
+      "you need to keep your car clean and screaming!"
+    ],
+    "kei014": [
+      "This cliff's terrain is full of surprises.",
+      "There are lots of nooks and crannies to find here,",
+      "and faster ways to move through the area.",
+      "Be careful near the dropoff side of the cliff.",
+      "Pick a wrong place to jump, and your racing days will be over!",
+      "Remember, open terrain means lots of opportunities",
+      "to acquire and take out targets.",
+      "So stay on top of your weapons at all times.",
+      "Good luck!"
+    ],
+    "kei016": [
+      "The Atoll Arena has plenty of places to hide between cliffs,",
+      "so keep moving and be a hard target.",
+      "Don't get stuck in the water or you'll be a sitting duck.",
+      "In the open areas, hit your targets hard and then get to cover."
+    ],
+    "kei017": [
+      "This race is through the docks.",
+      "It's a rough part of town so watch your six.",
+      "There are lots of obstacles and plenty of places to splash,",
+      "so keep sharp.",
+      "Use turbos where you have breathing room,",
+      "and remember to keep away from the water.",
+      "Ready to race, Jak?"
+    ],
+    "kei018": [
+      "The mountain track has plenty of terrain challenges.",
+      "Watch for big jumps to get Hang Time and badly needed boosts.",
+      "Two words: trees kill.",
+      "Avoid them or you'll lose precious time.",
+      "Look for the fastest way throught the many obstacles",
+      "and get to the finish first."
+    ],
+    "kei019": [
+      "The marauder area is a real neckbreaker.",
+      "Lots of terrain shifts and challenging turn approaches.",
+      "Look for a clean line through the rolling tundra",
+      "and make jumps where you can cut corners.",
+      "Have fun!"
+    ],
+    "kei020": [
+      "The temple track has plenty of opportunity for the veteran drivers",
+      "and lots of death for the novices.",
+      "Keep plenty of speed through the turns,",
+      "and watch for temple structures you can get air off of.",
+      "Make me proud, Jak!"
+    ],
+    "kei022": [
+      "This is another cross-track event.",
+      "These longer events require more concentration, so stay focused.",
+      "And shoot for low lap times. Each one adds up.",
+      "And if you can concentrate on the long haul,",
+      "you'll be in a good position on the final lap.",
+      "This race is a marathon, not a sprint."
+    ],
+    "kei023": [
+      "Here's another long race, Jak.",
+      "Remember that speed equals clean lines and smart driving.",
+      "So keep your racer in smart slides",
+      "and try not to miss any powerups.",
+      "Every little bit helps on the long haul."
+    ],
+    "kei024": [
+      "This is another arena event.",
+      "Don't forget that there are plenty of times",
+      "when a target is a sitting duck,",
+      "and other times when the other guy has the advantage.",
+      "Know the difference, and pick your battles wisely,",
+      "that way you'll always have the upper hand."
+    ],
+    "kei025": [
+      "This is a brawl track, Jak.",
+      "Keep your head down and your targets in front of you,",
+      "or you'll be toast.",
+      "I've seen some pretty nasty battles here,",
+      "so get the big weapons and make 'em pay."
+    ],
+    "kei026": [
+      "This is a speed track, Jak.",
+      "Survival of the fastest,",
+      "so keep pushing hard and get all the turbos you can.",
+      "Don't let up, or you'll be in the back of the pack."
+    ],
+    "kei027": [
+      "Watch out, Jak!",
+      "This event has lots of traffic out there, so be careful.",
+      "The extra vehicles on the road",
+      "will make the track much more dangerous.",
+      "Watch those corners,",
+      "and be careful when you're going head-to-head.",
+      "Any collisions you have will rob you of valuable time."
+    ],
+    "kei028": [
+      "This is a Capture the Power Cell event, Jak.",
+      "Get the Power Cell and bring it back to your base for a score.",
+      "The more cells you bring back, the higher your score will be.",
+      "But don't forget,",
+      "you've got to stop the other guys from doing the same.",
+      "The team with the highest score wins!"
+    ],
+    "kei029": [
+      "This is a hunt, Jak.",
+      "The object of this event is to take out",
+      "as many nasty creatures as you can.",
+      "The racer with the highest kills at the end wins.",
+      "Go get 'em!"
+    ],
+    "kei030": [
+      "This is an Artifact Race, Jak.",
+      "You'll need to collect as many artifacts as you can,",
+      "and the one with the highest count wins.",
+      "When an artifact appears, get there first and it's yours.",
+      "Of course, there'll lots of competitors out there,",
+      "so you'll have to be the fastest and the smartest if you want to win.",
+      "But I know you can do it!"
+    ],
+    "kei033r": [
+      "I've added a new mod for your car, Jak."
+    ],
+    "kei034r": [
+      "That new modification should keep you humming."
+    ],
+    "kei035r": [
+      "Another modification is installed.",
+      "Now your ride should really scream!"
+    ],
+    "kei036r": [
+      "This new mod I've installed should really scare the competition."
+    ],
+    "kei037r": [
+      "I fixed up your car, Jak. It should really scream now!"
+    ],
+    "kei038r": [
+      "Okay Jak, your new car is ready.",
+      "It's a sweet ride!"
+    ],
+    "kei039r": [
+      "I've hooked up the new mod, Jak.",
+      "Your racer will be much better now."
+    ],
+    "kei040r": [
+      "I've put another mod on your car.",
+      "Now you're cooking!"
+    ],
+    "kei041r": [
+      "I just installed a new mod, Jak.",
+      "It'll really help your lap times."
+    ],
+    "kei042r": [
+      "That mod'll really help your kill counts.",
+      "Go get 'em, tiger!"
+    ],
+    "kei043r": [
+      "Okay, your new mod is in!",
+      "Hope you like what it does for ya."
+    ],
+    "kei044r": [
+      "I put that new mod in you asked for.",
+      "Wow, that's a sweet addition!"
+    ],
+    "kei045r": [
+      "Another mod ready to roll!",
+      "This new mod will really help you on the track."
+    ],
+    "kei046r": [
+      "Another car ready to roll!",
+      "This new mod will really help you on the track."
+    ],
+    "kei047r": [
+      "Hope you like the new mod I've installed in your car.",
+      "I sure do."
+    ],
+    "kei048r": [
+      "You've got a new car, Jak!"
+    ],
+    "kei049r": [
+      "You've won another car, Jak!"
+    ],
+    "kei050r": [
+      "Go for it, Jak! I'll cover you.",
+      "Just keep driving hard, your car can handle it."
+    ],
+    "kei051": [
+      "You're facing a Grand Prix qualifier, Jak.",
+      "In addition to season standings,",
+      "you must earn a gold medal in each qualifying race",
+      "in order to be invited to the big Grand Prix events."
+    ],
+    "kei052": [
+      "This is a Grand Prix qualifier, Jak.",
+      "You must earn a gold medal in each qualifying race",
+      "in order to be invited to the big event."
+    ],
+    "kei053": [
+      "This is the Red Cup Grand Prix.",
+      "In this challenge you'll have to compete in three events in a row",
+      "and finish with the highest total score to win it all.",
+      "Don't panic if you fall behind in the earlier rounds,",
+      "it's the final score that counts.",
+      "Look out for UR-86 on the track,",
+      "he'll be your toughest competition today."
+    ],
+    "kei054": [
+      "Here we go with the Green Cup Grand Prix!",
+      "That infamous bad boy Kleiver will be out there looking for you,",
+      "so watch your back, and keep those defensive weapons handy.",
+      "This is a three-race challenge,",
+      "so stay close to the leaders and keep consistent."
+    ],
+    "kei055": [
+      "All right, Jak. Are you ready for the Blue Cup Grand Prix?",
+      "Be careful, Razer is known for his fast moves and cheating style.",
+      "Don't be surprised if he tries to",
+      "pull a few tricks out there you haven't seen."
+    ],
+    "kei056": [
+      "This is it, Jak! The Yellow Cup Grand Prix!",
+      "The winner of this race will be the Kras City grand champion,",
+      "and take home all the marbles!",
+      "Rumor has it there's a mystery racer in this final competition.",
+      "Mizo must be pulling another one of his dirty tricks,",
+      "so be careful, and get ready for anything!",
+      "We're counting on you, Jak!"
+    ],
+    "kei057": [
+      "This is a Freeze Rally, Jak.",
+      "Racing fast isn't the most important thing in this trial,",
+      "you also have to hit the time freezers",
+      "to stop the clock and get the lowest time.",
+      "Running into each freezer will halt the clock",
+      "for a set amount of seconds.",
+      "The more you freeze the clock, the lower your overall time will be.",
+      "Some freezers are worth more time than others,",
+      "so pick your path wisely, beat the lowest times to win.",
+      "Good luck!"
+    ],
+    "kei059": [
+      "In this event you want to collect the Power Cell,",
+      "then turbo to charge it up.",
+      "When the cell is fully charged you'll get points",
+      "and the cell will be fired off at the opponent in front of you.",
+      "You also get a mine in your red weapon slot",
+      "to protect you from players coming from behind.",
+      "The more Power Cells you collect and charge up,",
+      "the more points you'll get.",
+      "You'll get more points in later laps,",
+      "so go get 'em, big boy!"
+    ],
+    "kei060": [
+      "This is a Death Race through Spargus City and the temple.",
+      "Remember that this is all about taking out the drones,",
+      "the more the merrier.",
+      "Remember to take advantage of your weapons whenever you can.",
+      "Use 'em or lose 'em."
+    ],
+    "kei062": [
+      "Welcome to the coliseum!",
+      "This event is going to separate the men from the boys,",
+      "and the killer girls from the men!",
+      "Don't be shy, or you'll never win!"
+    ],
+    "kei063": [
+      "What we have here is an exciting",
+      "Capture the Power Cell challenge.",
+      "This event is all about teamwork,",
+      "so watch your wheelman and keep them covered.",
+      "The team that works together, wins together."
+    ],
+    "kei065": [
+      "All right Jak, this is a big one.",
+      "The Eastern Tour is a long and linear race,",
+      "packed full of turns and surprises.",
+      "This grueling event will lash out and bite anyone",
+      "who doesn't stay sharp and work the turns.",
+      "If you get behind early, just keep cool and make it up slowly.",
+      "You can do this!"
+    ],
+    "keir104r": [
+      "No!"
+    ],
+    "keir105r": [
+      "Not good!"
+    ],
+    "keir106r": [
+      "Oh yeah!"
+    ],
+    "keir107r": [
+      "I win!"
+    ],
+    "keir109r": [
+      "One for the trophy case!"
+    ],
+    "keir110r": [
+      "One for the record book!"
+    ],
+    "keir111r": [
+      "Nice race, Jak!"
+    ],
+    "keir112r": [
+      "In the bag, baby!"
+    ],
+    "keir114r": [
+      "Feeling good!"
+    ],
+    "keir115r": [
+      "See you at the finish line!"
+    ],
+    "keir118r": [
+      "Eat this!"
+    ],
+    "keir119r": [
+      "Up yours!"
+    ],
+    "keir128r": [
+      "Look out!"
+    ],
+    "keir136r": [
+      "Eat concrete!"
+    ],
+    "keir137r": [
+      "Eat wall!"
+    ],
+    "keir138r": [
+      "Chew concrete!"
+    ],
+    "keir141r": [
+      "Slide over!"
+    ],
+    "keir145r": [
+      "You're the man, Jak!"
+    ],
+    "keir156r": [
+      "Kiss the wall!"
+    ],
+    "keir159r": [
+      "Wow, baby...!"
+    ],
+    "keir160r": [
+      "I'm hit!"
+    ],
+    "keir161r": [
+      "I'm taking fire!"
+    ],
+    "keir175r": [
+      "Kill or be killed!"
+    ],
+    "keir179r": [
+      "Watch out!"
+    ],
+    "keir180r": [
+      "Watch it!"
+    ],
+    "keir181r": [
+      "See ya!"
+    ],
+    "keir184r": [
+      "Got another one!"
+    ],
+    "keir185r": [
+      "Bump and grind, baby!"
+    ],
+    "keir186r": [
+      "One racer down!"
+    ],
+    "keir187r": [
+      "Another racer bites the dust!"
+    ],
+    "keir191r": [
+      "Fire in the hole!"
+    ],
+    "keir192r": [
+      "Here's a little present!"
+    ],
+    "keir203r": [
+      "Bump this!"
+    ],
+    "keir212r": [
+      "One lap!"
+    ],
+    "keir213r": [
+      "Last lap!"
+    ],
+    "keir214r": [
+      "Final lap!"
+    ],
+    "keir216r": [
+      "Shift and be swift!"
+    ],
+    "keir217r": [
+      "Dropping the hammer!"
+    ],
+    "keir234r": [
+      "You ready for a girl to beat you?"
+    ],
+    "keir235r": [
+      "Watch out boys, here I come!"
+    ],
+    "keir236r": [
+      "All right, let's race!"
+    ],
+    "keir237r": [
+      "Let's mix it up!"
+    ],
+    "keir238r": [
+      "Good luck, sweethearts."
+    ],
+    "keir239r": [
+      "Gentlemen, start my engine."
+    ],
+    "keir240r": [
+      "I can race with the best of them!"
+    ],
+    "keir241r": [
+      "Okay boys, hear me roar!"
+    ],
+    "keir242r": [
+      "Let's kick it!"
+    ],
+    "keir243r": [
+      "Last one in is a rotten egg!"
+    ],
+    "keir244r": [
+      "Ready to race!"
+    ],
+    "keir245r": [
+      "Let's do this!"
+    ],
+    "keir246r": [
+      "Let's cruise!"
+    ],
+    "keir247r": [
+      "All right, let's rock!"
+    ],
+    "keir248r": [
+      "Race time!"
+    ],
+    "keir249r": [
+      "I'm ready to roll!"
+    ],
+    "keir250r": [
+      "Here we go!"
+    ],
+    "keir251r": [
+      "Ready to race!"
+    ],
+    "keir252r": [
+      "Let a girl show you how it's done."
+    ],
+    "keir253r": [
+      "Here we go, everyone!"
+    ],
+    "keir254r": [
+      "Good luck, all!"
+    ],
+    "keir255r": [
+      "Want a kiss?"
+    ],
+    "keir256r": [
+      "Here's a little kiss!"
+    ],
+    "keir257r": [
+      "Let's kiss bumpers!"
+    ],
+    "keir258r": [
+      "Bump and grind!"
+    ],
+    "keir259r": [
+      "Does someone need a hug?"
+    ],
+    "keir260r": [
+      "How's that?"
+    ],
+    "keir261r": [
+      "Don't make me angry."
+    ],
+    "keir262r": [
+      "You feeling me?"
+    ],
+    "keir263r": [
+      "Move over!"
+    ],
+    "keir264r": [
+      "Get clear!"
+    ],
+    "keir265r": [
+      "Give it up!"
+    ],
+    "keir266r": [
+      "Watch it!"
+    ],
+    "keir267r": [
+      "Get back!"
+    ],
+    "keir268r": [
+      "Move that pile of junk!"
+    ],
+    "keir269r": [
+      "Off the road!"
+    ],
+    "keir270r": [
+      "Do you mind?"
+    ],
+    "keir271r": [
+      "Off the road, boys!"
+    ],
+    "keir272r": [
+      "Ladies first!"
+    ],
+    "keir273r": [
+      "Chick racer coming through!"
+    ],
+    "keir274r": [
+      "Watch out for this woman driver!"
+    ],
+    "keir275r": [
+      "I've tuned my ride so well!"
+    ],
+    "keir276r": [
+      "Not so fast!"
+    ],
+    "keir277r": [
+      "See you at the finish line!"
+    ],
+    "keir278r": [
+      "Coming through!"
+    ],
+    "keir279r": [
+      "Passing through!"
+    ],
+    "keir280r": [
+      "Sorry guys, I'm late."
+    ],
+    "keir281r": [
+      "Move over, boys!"
+    ],
+    "keir282r": [
+      "See? Girls can race too!"
+    ],
+    "keir283r": [
+      "This is my race, guys!"
+    ],
+    "keir284r": [
+      "Stay clear!"
+    ],
+    "keir285r": [
+      "Is that all you've got?"
+    ],
+    "keir286r": [
+      "Look out!"
+    ],
+    "keir287r": [
+      "Bye bye!"
+    ],
+    "keir288r": [
+      "Bye bye, boys!"
+    ],
+    "keir289r": [
+      "Clear out, slowpoke!"
+    ],
+    "keir290r": [
+      "Out of my way, everyone!"
+    ],
+    "keir291r": [
+      "I've got some guns for ya!"
+    ],
+    "keir292r": [
+      "You gonna take that from a girl?"
+    ],
+    "keir293r": [
+      "Here's a little present!"
+    ],
+    "keir294r": [
+      "Boom, baby!"
+    ],
+    "keir295r": [
+      "Oh yeah! See ya, boy!"
+    ],
+    "keir296r": [
+      "Girl power!"
+    ],
+    "keir297r": [
+      "Girls rock!"
+    ],
+    "keir298r": [
+      "Caution: woman with guns!"
+    ],
+    "keir299r": [
+      "Here's a red rocket!"
+    ],
+    "keir300r": [
+      "Oh yeah, that had to hurt."
+    ],
+    "keir301r": [
+      "Wham bam, body slam!"
+    ],
+    "keir302r": [
+      "Ooh, right in the kisser!"
+    ],
+    "keir303r": [
+      "Sleep tight, sweetheart!"
+    ],
+    "keir304r": [
+      "Ooh, here's a little pain for your trouble!"
+    ],
+    "keir305r": [
+      "Here's some trouble!"
+    ],
+    "keir306r": [
+      "Kiss this!"
+    ],
+    "keir307r": [
+      "Eat this!"
+    ],
+    "keir308r": [
+      "Up your exhaust pipes!"
+    ],
+    "keir309r": [
+      "Get some, get some!"
+    ],
+    "keir310r": [
+      "You want a little of this?"
+    ],
+    "keir311r": [
+      "I got more where that came from!"
+    ],
+    "keir312r": [
+      "Don't mess with me!"
+    ],
+    "keir313r": [
+      "Sorry, but that's the game."
+    ],
+    "keir314r": [
+      "Here's a little pain!"
+    ],
+    "keir315r": [
+      "Have a missile where it counts!"
+    ],
+    "keir316r": [
+      "Here's a little missile music!"
+    ],
+    "keir317r": [
+      "This one's for you!"
+    ],
+    "keir318r": [
+      "Say good night, sweetheart!"
+    ],
+    "keir319r": [
+      "Fire in the hole!"
+    ],
+    "keir320r": [
+      "Here's a little mine to go!"
+    ],
+    "keir321r": [
+      "Have a mine, ay!"
+    ],
+    "keir322r": [
+      "Have a present!"
+    ],
+    "keir323r": [
+      "Here's a present!"
+    ],
+    "keir324r": [
+      "No!"
+    ],
+    "keir325r": [
+      "Not very gentlemanlike."
+    ],
+    "keir326r": [
+      "Ah, I'm taking hits!"
+    ],
+    "keir327r": [
+      "Incoming!"
+    ],
+    "keir328r": [
+      "Not looking good!"
+    ],
+    "keir329r": [
+      "Not good!"
+    ],
+    "keir330r": [
+      "I'm getting rocked here!"
+    ],
+    "keir331r": [
+      "Getting burned!"
+    ],
+    "keir332r": [
+      "My ride's getting peppered!"
+    ],
+    "keir333r": [
+      "Now I'm gonna have to fix this ride!"
+    ],
+    "keir335r": [
+      "Stop it!"
+    ],
+    "keir336r": [
+      "You'd hit a girl?"
+    ],
+    "keir337r": [
+      "Turn and burn!"
+    ],
+    "keir338r": [
+      "Okay boys, now I'm upset!"
+    ],
+    "keir339r": [
+      "Now I'm hurting!"
+    ],
+    "keir340r": [
+      "Oh, well that hurt."
+    ],
+    "keir341r": [
+      "That's gonna leave a mark."
+    ],
+    "keir342r": [
+      "No!"
+    ],
+    "keir347r": [
+      "Damn it!"
+    ],
+    "keir348r": [
+      "Not good!"
+    ],
+    "keir349r": [
+      "Please!"
+    ],
+    "keir350r": [
+      "Now I'm angry!"
+    ],
+    "keir353r": [
+      "You can't match me!"
+    ],
+    "keir354r": [
+      "I can hold you off!"
+    ],
+    "keir357r": [
+      "Boys, this is my race."
+    ],
+    "keir358r": [
+      "Waahoo!"
+    ],
+    "keir360r": [
+      "Pick a lane, buddy!"
+    ],
+    "keir361r": [
+      "Let me show you how it's done!"
+    ],
+    "keir364r": [
+      "One lap finished."
+    ],
+    "keir365r": [
+      "Another lap in the books."
+    ],
+    "keir366r": [
+      "Another lap down, looking good!"
+    ],
+    "keir367r": [
+      "Another lap over."
+    ],
+    "keir368r": [
+      "Another lap to go!"
+    ],
+    "keir369r": [
+      "Last lap!"
+    ],
+    "keir370r": [
+      "Final lap!"
+    ],
+    "keir371r": [
+      "One lap to go!"
+    ],
+    "keir372r": [
+      "We're on to the final lap!"
+    ],
+    "keir373r": [
+      "Only one more to go!"
+    ],
+    "keir374r": [
+      "This is it, last lap!"
+    ],
+    "keir375r": [
+      "To the finish!"
+    ],
+    "keir376r": [
+      "I did it, I won!"
+    ],
+    "keir377r": [
+      "Yes! I won!"
+    ],
+    "keir378r": [
+      "One for the women!"
+    ],
+    "keir379r": [
+      "One for the girls!"
+    ],
+    "keir380r": [
+      "My win!"
+    ],
+    "keir381r": [
+      "You let a girl beat you?"
+    ],
+    "keir382r": [
+      "Not bad, boys."
+    ],
+    "keir383r": [
+      "Oh yeah, I beat you all!"
+    ],
+    "keir384r": [
+      "The good girl wins again!"
+    ],
+    "keir385r": [
+      "I win again!"
+    ],
+    "keir386r": [
+      "See daddy? I can race!"
+    ],
+    "keir387r": [
+      "This one was for Samos!"
+    ],
+    "keir388r": [
+      "I did it, daddy!"
+    ],
+    "keir389r": [
+      "Ooh, that must have hurt."
+    ],
+    "keir390r": [
+      "How's that for talent?"
+    ],
+    "keir391r": [
+      "This one's for Jak!"
+    ],
+    "keir392r": [
+      "Good girls finish first!"
+    ],
+    "keir393r": [
+      "Good girls can finish first!"
+    ],
+    "keir394r": [
+      "I lost."
+    ],
+    "keir395r": [
+      "No!"
+    ],
+    "keir396r": [
+      "Another loss!"
+    ],
+    "keir397r": [
+      "Not again!"
+    ],
+    "keir398r": [
+      "Ah, another failure."
+    ],
+    "keir399r": [
+      "Fine, let's go again."
+    ],
+    "keir400r": [
+      "Maybe this time, but let's try again."
+    ],
+    "keir401r": [
+      "Okay, so I lost."
+    ],
+    "keir408r": [
+      "Rock and roll!"
+    ],
+    "keir422r": [
+      "That's mine!"
+    ],
+    "keir423r": [
+      "I'll take that!"
+    ],
+    "keir424r": [
+      "One more for me!"
+    ],
+    "keir425r": [
+      "I'm gonna get 'em all!"
+    ],
+    "keir426r": [
+      "Another one for me!"
+    ],
+    "keir427r": [
+      "Yes, I got it!"
     ],
     "keit101r": [
       "It's been a while since you've raced, Jak.",
@@ -4339,7 +5281,7 @@
       "That was close! Nice shooting!"
     ],
     "keit195r": [
-      "Alright, you've completed your training.",
+      "All right, you've completed your training.",
       "Now let's see if you can hang with the big boys."
     ],
     "keit196r": [
