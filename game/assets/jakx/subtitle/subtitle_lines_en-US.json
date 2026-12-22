@@ -2850,6 +2850,843 @@
       "That's going to ruin someone's day!",
       "My guess? It's Razer. "
     ],
+    "jak001r": [
+      "Hang on, we're coming!"
+    ],
+    "jak002r": [
+      "Eat this, Razer!"
+    ],
+    "jak003r": [
+      "What? What about what you said?"
+    ],
+    "jak004r": [
+      "Thanks, Keira. It's good to have you out here."
+    ],
+    "jak005r": [
+      "The brakes are out!"
+    ],
+    "jak006r": [
+      "Something's wrong, the brakes aren't working right!"
+    ],
+    "jak007r": [
+      "The brakes aren't working right!"
+    ],
+    "jak008r": [
+      "The steering's messed up!"
+    ],
+    "jak009r": [
+      "I can't steer well!"
+    ],
+    "jak010r": [
+      "The steering's loose!"
+    ],
+    "jak011r": [
+      "I can't shoot!"
+    ],
+    "jak012r": [
+      "I can't fire a weapon!"
+    ],
+    "jak013r": [
+      "The turbo's stuck!"
+    ],
+    "jak014r": [
+      "Turbo won't work!"
+    ],
+    "jak015r": [
+      "Something's wrong."
+    ],
+    "jak016r": [
+      "I can't use eco!"
+    ],
+    "jak017r": [
+      "I can't collect eco!"
+    ],
+    "jak018r": [
+      "The eco collector is damaged."
+    ],
+    "jak019r": [
+      "The eco collector is broken."
+    ],
+    "jak020r": [
+      "I've got a problem."
+    ],
+    "jak021r": [
+      "This is bad."
+    ],
+    "jak022r": [
+      "This is real bad."
+    ],
+    "jak023r": [
+      "The vehicle's damaged!"
+    ],
+    "jak024r": [
+      "The vehicle's coming apart!"
+    ],
+    "jak104r": [
+      "Noo!"
+    ],
+    "jak105r": [
+      "Not good!"
+    ],
+    "jak106r": [
+      "Hold on, Dax!"
+    ],
+    "jak107r": [
+      "Look out, Dax!"
+    ],
+    "jak108r": [
+      "Oh yeah!"
+    ],
+    "jak109r": [
+      "We win!"
+    ],
+    "jak110r": [
+      "Yeah! We won!"
+    ],
+    "jak111r": [
+      "One for the trophy case!"
+    ],
+    "jak112r": [
+      "Oh yeah, one for the record book!"
+    ],
+    "jak113r": [
+      "Nice racing, Daxter!"
+    ],
+    "jak114r": [
+      "In the bag, baby."
+    ],
+    "jak115r": [
+      "We got 'em!"
+    ],
+    "jak116r": [
+      "See you at the finish line, buddy."
+    ],
+    "jak118r": [
+      "He's getting away!"
+    ],
+    "jak131r": [
+      "I got your back, Dax!"
+    ],
+    "jak132r": [
+      "Eat concrete!"
+    ],
+    "jak133r": [
+      "Eat wall!"
+    ],
+    "jak134r": [
+      "Look out!"
+    ],
+    "jak135r": [
+      "You're the man, Dax!"
+    ],
+    "jak136r": [
+      "Hit the finish line!"
+    ],
+    "jak142r": [
+      "Kiss the wall!"
+    ],
+    "jak144r": [
+      "We're hit!"
+    ],
+    "jak145r": [
+      "We're taking fire!"
+    ],
+    "jak147r": [
+      "It's looking bad, Dax!"
+    ],
+    "jak148r": [
+      "We're almost out!"
+    ],
+    "jak149r": [
+      "We're on fire!"
+    ],
+    "jak156r": [
+      "Here we go!"
+    ],
+    "jak157r": [
+      "Hang on!"
+    ],
+    "jak158r": [
+      "Watch out!"
+    ],
+    "jak159r": [
+      "We got him!"
+    ],
+    "jak160r": [
+      "We got another one!"
+    ],
+    "jak161r": [
+      "Bump and grind, baby!"
+    ],
+    "jak163r": [
+      "Turn and burn, baby!"
+    ],
+    "jak164r": [
+      "Fire in the hole!"
+    ],
+    "jak165r": [
+      "I see him, Dax!"
+    ],
+    "jak166r": [
+      "We got him now!"
+    ],
+    "jak172r": [
+      "We're losing him!"
+    ],
+    "jak175r": [
+      "Bump this, buddy."
+    ],
+    "jak176r": [
+      "Kiss my fender!"
+    ],
+    "jak177r": [
+      "We gotta keep with him!"
+    ],
+    "jak181r": [
+      "Come on, Dax, one more lap!"
+    ],
+    "jak182r": [
+      "One more lap!"
+    ],
+    "jak183r": [
+      "One lap!"
+    ],
+    "jak184r": [
+      "Last lap!"
+    ],
+    "jak185r": [
+      "Final lap!"
+    ],
+    "jak198r": [
+      "We've got company!"
+    ],
+    "jak199r": [
+      "That's what I call racing!"
+    ],
+    "jak200r": [
+      "In the bag!"
+    ],
+    "jak201r": [
+      "You ready to dance?"
+    ],
+    "jak202r": [
+      "Let's get it on!"
+    ],
+    "jak203r": [
+      "Let's race!"
+    ],
+    "jak204r": [
+      "The hunt is on!"
+    ],
+    "jak205r": [
+      "Let's mix it up!"
+    ],
+    "jak206r": [
+      " Jak is in the house!"
+    ],
+    "jak207r": [
+      "Ready to get carjacked?"
+    ],
+    "jak208r": [
+      "Think you can match with me?"
+    ],
+    "jak209r": [
+      "All right, let's race!"
+    ],
+    "jak210r": [
+      "Good luck everyone."
+    ],
+    "jak211r": [
+      "Gentlemen, start your engines."
+    ],
+    "jak212r": [
+      "Let's kick it!"
+    ],
+    "jak213r": [
+      "Last one in is a rotten Pecker egg."
+    ],
+    "jak214r": [
+      "Ready to race!"
+    ],
+    "jak215r": [
+      "Let's do this!"
+    ],
+    "jak216r": [
+      "Let's cruise!"
+    ],
+    "jak217r": [
+      "All right, let's rock!"
+    ],
+    "jak218r": [
+      "Race time!"
+    ],
+    "jak219r": [
+      "Let's scream."
+    ],
+    "jak220r": [
+      "This is gonna be fun."
+    ],
+    "jak221r": [
+      "I'm ready to roll!"
+    ],
+    "jak222r": [
+      "Here we go!"
+    ],
+    "jak223r": [
+      "Ready to rumble."
+    ],
+    "jak224r": [
+      "Watch my exhaust."
+    ],
+    "jak225r": [
+      "Here we go, people."
+    ],
+    "jak226r": [
+      "This is what I love to do."
+    ],
+    "jak227r": [
+      "I know how to race."
+    ],
+    "jak228r": [
+      "Good luck, all."
+    ],
+    "jak229r": [
+      "Out of my way!"
+    ],
+    "jak230r": [
+      "Move over!"
+    ],
+    "jak231r": [
+      "Bump and grind!"
+    ],
+    "jak232r": [
+      "How's that?"
+    ],
+    "jak233r": [
+      "Off the road you go!"
+    ],
+    "jak234r": [
+      "You feeling this?"
+    ],
+    "jak235r": [
+      "Move over, buddy!"
+    ],
+    "jak236r": [
+      "Get clear!"
+    ],
+    "jak237r": [
+      "Want some more?"
+    ],
+    "jak238r": [
+      "Give it up!"
+    ],
+    "jak239r": [
+      "Watch it!"
+    ],
+    "jak240r": [
+      "Get over!"
+    ],
+    "jak241r": [
+      "Move that pile of junk!"
+    ],
+    "jak242r": [
+      "Off the road you go!"
+    ],
+    "jak243r": [
+      "This is my track!"
+    ],
+    "jak244r": [
+      "Rolling through!"
+    ],
+    "jak245r": [
+      "Here comes lightning!"
+    ],
+    "jak246r": [
+      "Lightning strikes again!"
+    ],
+    "jak247r": [
+      "Here comes a blur!"
+    ],
+    "jak248r": [
+      "I'll see you at the finish line!"
+    ],
+    "jak249r": [
+      "Dark Jak coming through!"
+    ],
+    "jak250r": [
+      "Coming through!"
+    ],
+    "jak251r": [
+      "Passing through!"
+    ],
+    "jak252r": [
+      "Here comes the screamer!"
+    ],
+    "jak253r": [
+      "Sorry guys, I've got a date with the finish line!"
+    ],
+    "jak254r": [
+      "Move over!"
+    ],
+    "jak255r": [
+      "Wave to everyone, Daxter!"
+    ],
+    "jak256r": [
+      "Put your finger away, Dax!"
+    ],
+    "jak257r": [
+      "Haha! Have sidekick, will travel!"
+    ],
+    "jak258r": [
+      "Out of my way!"
+    ],
+    "jak259r": [
+      "This is my race!"
+    ],
+    "jak260r": [
+      "Stay clear!"
+    ],
+    "jak261r": [
+      "Is that your best?"
+    ],
+    "jak262r": [
+      "Look out!"
+    ],
+    "jak263r": [
+      "Bye bye!"
+    ],
+    "jak264r": [
+      "See ya!"
+    ],
+    "jak265r": [
+      "Lead, follow, or get out of the way!"
+    ],
+    "jak266r": [
+      "Slowpokes!"
+    ],
+    "jak267r": [
+      "Out of my way, everyone!"
+    ],
+    "jak269r": [
+      "Don't make me mad."
+    ],
+    "jak271r": [
+      "You can't hurt me!"
+    ],
+    "jak272r": [
+      "Here's some love!"
+    ],
+    "jak273r": [
+      "Feeling jacked up?"
+    ],
+    "jak274r": [
+      "I'm gonna jack you up!"
+    ],
+    "jak275r": [
+      "Here's a little present."
+    ],
+    "jak276r": [
+      "Here's a little hero hell!"
+    ],
+    "jak277r": [
+      "Boom, baby!"
+    ],
+    "jak278r": [
+      "Here's one for you!"
+    ],
+    "jak279r": [
+      "Ooh, did that hurt?"
+    ],
+    "jak280r": [
+      "Eat this!"
+    ],
+    "jak281r": [
+      "I got you now!"
+    ],
+    "jak282r": [
+      "Here's a rocket where it counts!"
+    ],
+    "jak283r": [
+      "Here's a rocket up your exhaust!"
+    ],
+    "jak284r": [
+      "Eat my flames!"
+    ],
+    "jak285r": [
+      "Oh yeah, that had to hurt!"
+    ],
+    "jak286r": [
+      "Wham bam, baby!"
+    ],
+    "jak287r": [
+      "Right up the pipes!"
+    ],
+    "jak288r": [
+      "Sleep tight, buddy!"
+    ],
+    "jak289r": [
+      "Here's a little pain!"
+    ],
+    "jak290r": [
+      "Have a little trouble?"
+    ],
+    "jak291r": [
+      "Here's a little kiss."
+    ],
+    "jak292r": [
+      "Want some more?"
+    ],
+    "jak293r": [
+      "Get some, get some!"
+    ],
+    "jak294r": [
+      "You want a little love?"
+    ],
+    "jak295r": [
+      "I got more where that came from!"
+    ],
+    "jak296r": [
+      "Don't mess with me!"
+    ],
+    "jak297r": [
+      "Sorry, but that's the game."
+    ],
+    "jak298r": [
+      "Here's a little missile music!"
+    ],
+    "jak299r": [
+      "This one's for you."
+    ],
+    "jak300r": [
+      "Say goodnight, buddy."
+    ],
+    "jak301r": [
+      "Fire in the hole!"
+    ],
+    "jak302r": [
+      "Here's a mine for you!"
+    ],
+    "jak303r": [
+      "Have a mine, buddy!"
+    ],
+    "jak304r": [
+      "Here's a present."
+    ],
+    "jak305r": [
+      "No!"
+    ],
+    "jak306r": [
+      "Ahh! I'm taking hits!"
+    ],
+    "jak307r": [
+      "Incoming!"
+    ],
+    "jak308r": [
+      "Now I'm in trouble!"
+    ],
+    "jak309r": [
+      "Not looking good!"
+    ],
+    "jak310r": [
+      "Not good!"
+    ],
+    "jak311r": [
+      "Bad, bad!"
+    ],
+    "jak312r": [
+      "I'm getting rocked here!"
+    ],
+    "jak313r": [
+      "Getting burned!"
+    ],
+    "jak314r": [
+      "Hey, watch it!"
+    ],
+    "jak315r": [
+      "I'm getting nailed!"
+    ],
+    "jak317r": [
+      "Damn!"
+    ],
+    "jak318r": [
+      "Whatever."
+    ],
+    "jak319r": [
+      "I'm a sitting duck!"
+    ],
+    "jak320r": [
+      "Turn and burn, baby!"
+    ],
+    "jak321r": [
+      "Okay, now you've pissed me off!"
+    ],
+    "jak322r": [
+      "You want some Dark Jak?"
+    ],
+    "jak323r": [
+      "Ooh, that hurt."
+    ],
+    "jak324r": [
+      "That's gonna leave a mark!"
+    ],
+    "jak325r": [
+      "Nooo!"
+    ],
+    "jak326r": [
+      "No!"
+    ],
+    "jak332r": [
+      "Not good!"
+    ],
+    "jak333r": [
+      "Not again!"
+    ],
+    "jak334r": [
+      "Please!"
+    ],
+    "jak335r": [
+      "Now I'm pissed."
+    ],
+    "jak336r": [
+      "I'll get you for that!"
+    ],
+    "jak337r": [
+      "?????????????"
+    ],
+    "jak338r": [
+      "Pile of junk!"
+    ],
+    "jak339r": [
+      "More twisted metal!"
+    ],
+    "jak340r": [
+      "Not another wipeout!"
+    ],
+    "jak355r": [
+      "Let's do it, Dax!"
+    ],
+    "jak356r": [
+      "Watch out, Dax!"
+    ],
+    "jak357r": [
+      "Hang on, Daxter!"
+    ],
+    "jak361r": [
+      "I can hold you all off!"
+    ],
+    "jak364r": [
+      "I'm dropping the hammer!"
+    ],
+    "jak366r": [
+      "This is my race, buddy."
+    ],
+    "jak367r": [
+      "Woohoo!"
+    ],
+    "jak368r": [
+      "Oh yeah!"
+    ],
+    "jak369r": [
+      "Pick a lane, buddy."
+    ],
+    "jak370r": [
+      "Dark hero coming through!"
+    ],
+    "jak371r": [
+      "Let me show you how it's done!"
+    ],
+    "jak373r": [
+      "One lap finished."
+    ],
+    "jak374r": [
+      "Another lap in the books."
+    ],
+    "jak375r": [
+      "Another lap done."
+    ],
+    "jak376r": [
+      "Another lap down, looking good!"
+    ],
+    "jak377r": [
+      "Another lap over."
+    ],
+    "jak378r": [
+      "One lap to go!"
+    ],
+    "jak379r": [
+      "Last lap!"
+    ],
+    "jak380r": [
+      "Final lap!"
+    ],
+    "jak381r": [
+      "We're on to the final lap!"
+    ],
+    "jak382r": [
+      "Only one more to go!"
+    ],
+    "jak383r": [
+      "This is it, last lap!"
+    ],
+    "jak384r": [
+      "To the finish!"
+    ],
+    "jak385r": [
+      "I did it, I won!"
+    ],
+    "jak386r": [
+      "I won!"
+    ],
+    "jak387r": [
+      "Hah! You all lose!"
+    ],
+    "jak388r": [
+      "I won the bet!"
+    ],
+    "jak389r": [
+      "I beat Blitz!"
+    ],
+    "jak390r": [
+      "I beat Kleiver!"
+    ],
+    "jak391r": [
+      "I just eighty-sixed UR-86."
+    ],
+    "jak392r": [
+      "I beat UR-86!"
+    ],
+    "jak393r": [
+      "I beat Razer!"
+    ],
+    "jak394r": [
+      "Winner by a furball."
+    ],
+    "jak395r": [
+      "Mizo's history!"
+    ],
+    "jak396r": [
+      "Yeah! We win!"
+    ],
+    "jak397r": [
+      "We win!"
+    ],
+    "jak398r": [
+      "The hero wins again!"
+    ],
+    "jak399r": [
+      "I win again!"
+    ],
+    "jak400r": [
+      "Now I'm happy!"
+    ],
+    "jak401r": [
+      "Yeah! Bring on the cheers!"
+    ],
+    "jak402r": [
+      "My win!"
+    ],
+    "jak403r": [
+      "Oh yeah, I beat the best!"
+    ],
+    "jak404r": [
+      "Ooh, that must've hurt."
+    ],
+    "jak405r": [
+      "How's that for speed?"
+    ],
+    "jak406r": [
+      "This one's for my girl Keira!"
+    ],
+    "jak407r": [
+      "Yeah, Samos taught me well!"
+    ],
+    "jak408r": [
+      "This one's for Damas."
+    ],
+    "jak409r": [
+      "I lost!"
+    ],
+    "jak410r": [
+      "No!"
+    ],
+    "jak411r": [
+      "Ah, I lost!"
+    ],
+    "jak412r": [
+      "Let's go again!"
+    ],
+    "jak413r": [
+      "It was close!"
+    ],
+    "jak414r": [
+      "Another loss?!"
+    ],
+    "jak415r": [
+      "Not again."
+    ],
+    "jak416r": [
+      "Another failure!"
+    ],
+    "jak417r": [
+      "Fine, let's go again."
+    ],
+    "jak418r": [
+      "Let's go again, buddy."
+    ],
+    "jak419r": [
+      "Maybe this time."
+    ],
+    "jak420r": [
+      "Ah, I lost another one!"
+    ],
+    "jak421r": [
+      "I lost another one!"
+    ],
+    "jak422r": [
+      "I've got him!"
+    ],
+    "jak423r": [
+      "Come here!"
+    ],
+    "jak424r": [
+      "He's mine!"
+    ],
+    "jak426r": [
+      "He's history!"
+    ],
+    "jak429r": [
+      "I'll get you!"
+    ],
+    "jak430r": [
+      "Now I'm ahead!"
+    ],
+    "jak431r": [
+      "You're too slow!"
+    ],
+    "jak432r": [
+      "Rock and roll, Dax!"
+    ],
+    "jak433r": [
+      "Rock and roll!"
+    ],
+    "jak449r": [
+      "That's mine!"
+    ],
+    "jak450r": [
+      "I'll take that."
+    ],
+    "jak451r": [
+      "One more for me!"
+    ],
+    "jak452r": [
+      "I'm gonna get 'em all!"
+    ],
+    "jak453r": [
+      "Mine too!"
+    ],
+    "jak454r": [
+      "One for the hero!"
+    ],
     "keit101r": [
       "It's been a while since you've raced, Jak.",
       "So let's take your vehicle out on a track",
