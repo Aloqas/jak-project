@@ -5409,7 +5409,5573 @@
       ]
     },
     "gtb001": {
-      "lines": []
+      "lines": [
+        {
+          "frame_end": 65,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 135,
+          "frame_start": 66,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 220,
+          "frame_start": 136,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 300,
+          "frame_start": 221,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 338,
+          "frame_start": 301,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 415,
+          "frame_start": 339,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb002": {
+      "lines": [
+        {
+          "frame_end": 36,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 102,
+          "frame_start": 37,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 175,
+          "frame_start": 103,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 274,
+          "frame_start": 176,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 377,
+          "frame_start": 275,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 484,
+          "frame_start": 378,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb003": {
+      "lines": [
+        {
+          "frame_end": 50,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 132,
+          "frame_start": 51,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 192,
+          "frame_start": 133,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 257,
+          "frame_start": 193,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 356,
+          "frame_start": 258,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 440,
+          "frame_start": 357,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 523,
+          "frame_start": 441,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb004": {
+      "lines": [
+        {
+          "frame_end": 109,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 216,
+          "frame_start": 110,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 269,
+          "frame_start": 217,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 320,
+          "frame_start": 270,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 446,
+          "frame_start": 321,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 521,
+          "frame_start": 447,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb005": {
+      "lines": [
+        {
+          "frame_end": 102,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 182,
+          "frame_start": 103,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 248,
+          "frame_start": 183,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 345,
+          "frame_start": 249,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 440,
+          "frame_start": 346,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 534,
+          "frame_start": 441,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 625,
+          "frame_start": 535,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb006": {
+      "lines": [
+        {
+          "frame_end": 62,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 180,
+          "frame_start": 63,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 232,
+          "frame_start": 181,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 290,
+          "frame_start": 233,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 363,
+          "frame_start": 291,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 430,
+          "frame_start": 364,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 512,
+          "frame_start": 431,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 552,
+          "frame_start": 513,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb007": {
+      "lines": [
+        {
+          "frame_end": 97,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 144,
+          "frame_start": 98,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 187,
+          "frame_start": 145,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 261,
+          "frame_start": 188,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 327,
+          "frame_start": 262,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 350,
+          "frame_start": 328,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb008": {
+      "lines": [
+        {
+          "frame_end": 69,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 110,
+          "frame_start": 70,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 169,
+          "frame_start": 111,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 247,
+          "frame_start": 170,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 300,
+          "frame_start": 248,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb009": {
+      "lines": [
+        {
+          "frame_end": 73,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 162,
+          "frame_start": 74,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 228,
+          "frame_start": 163,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 341,
+          "frame_start": 229,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 410,
+          "frame_start": 342,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb010": {
+      "lines": [
+        {
+          "frame_end": 60,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 158,
+          "frame_start": 61,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 260,
+          "frame_start": 159,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 330,
+          "frame_start": 261,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 416,
+          "frame_start": 331,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb011": {
+      "lines": [
+        {
+          "frame_end": 145,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb012": {
+      "lines": [
+        {
+          "frame_end": 67,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb013": {
+      "lines": [
+        {
+          "frame_end": 105,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb014": {
+      "lines": [
+        {
+          "frame_end": 57,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb015": {
+      "lines": [
+        {
+          "frame_end": 75,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 147,
+          "frame_start": 76,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb016": {
+      "lines": [
+        {
+          "frame_end": 105,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb017": {
+      "lines": [
+        {
+          "frame_end": 124,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb018": {
+      "lines": [
+        {
+          "frame_end": 96,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb019": {
+      "lines": [
+        {
+          "frame_end": 128,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb020": {
+      "lines": [
+        {
+          "frame_end": 105,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb021": {
+      "lines": [
+        {
+          "frame_end": 90,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb022": {
+      "lines": [
+        {
+          "frame_end": 99,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb023": {
+      "lines": [
+        {
+          "frame_end": 66,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb024": {
+      "lines": [
+        {
+          "frame_end": 66,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb025": {
+      "lines": [
+        {
+          "frame_end": 83,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb026": {
+      "lines": [
+        {
+          "frame_end": 111,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb027": {
+      "lines": [
+        {
+          "frame_end": 91,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb028": {
+      "lines": [
+        {
+          "frame_end": 70,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb029": {
+      "lines": [
+        {
+          "frame_end": 71,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb030": {
+      "lines": [
+        {
+          "frame_end": 108,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb031": {
+      "lines": [
+        {
+          "frame_end": 119,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb032": {
+      "lines": [
+        {
+          "frame_end": 114,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb033": {
+      "lines": [
+        {
+          "frame_end": 75,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb034": {
+      "lines": [
+        {
+          "frame_end": 81,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb035": {
+      "lines": [
+        {
+          "frame_end": 65,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb036": {
+      "lines": [
+        {
+          "frame_end": 75,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb037": {
+      "lines": [
+        {
+          "frame_end": 107,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb038": {
+      "lines": [
+        {
+          "frame_end": 78,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb039": {
+      "lines": [
+        {
+          "frame_end": 90,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb040": {
+      "lines": [
+        {
+          "frame_end": 87,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb041": {
+      "lines": [
+        {
+          "frame_end": 75,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb042": {
+      "lines": [
+        {
+          "frame_end": 88,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb043": {
+      "lines": [
+        {
+          "frame_end": 88,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb044": {
+      "lines": [
+        {
+          "frame_end": 104,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb045": {
+      "lines": [
+        {
+          "frame_end": 84,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb046": {
+      "lines": [
+        {
+          "frame_end": 88,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb047": {
+      "lines": [
+        {
+          "frame_end": 95,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb048": {
+      "lines": [
+        {
+          "frame_end": 82,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb049": {
+      "lines": [
+        {
+          "frame_end": 125,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb050": {
+      "lines": [
+        {
+          "frame_end": 78,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb051": {
+      "lines": [
+        {
+          "frame_end": 86,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb052": {
+      "lines": [
+        {
+          "frame_end": 105,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb053": {
+      "lines": [
+        {
+          "frame_end": 101,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb054": {
+      "lines": [
+        {
+          "frame_end": 69,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb055": {
+      "lines": [
+        {
+          "frame_end": 87,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb056": {
+      "lines": [
+        {
+          "frame_end": 99,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb057": {
+      "lines": [
+        {
+          "frame_end": 43,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb101": {
+      "lines": [
+        {
+          "frame_end": 102,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb102": {
+      "lines": [
+        {
+          "frame_end": 86,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb103": {
+      "lines": [
+        {
+          "frame_end": 140,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb104": {
+      "lines": [
+        {
+          "frame_end": 67,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb105": {
+      "lines": [
+        {
+          "frame_end": 58,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb106": {
+      "lines": [
+        {
+          "frame_end": 91,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb107": {
+      "lines": [
+        {
+          "frame_end": 87,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb110": {
+      "lines": [
+        {
+          "frame_end": 75,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb111": {
+      "lines": [
+        {
+          "frame_end": 63,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb112": {
+      "lines": [
+        {
+          "frame_end": 78,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb113": {
+      "lines": [
+        {
+          "frame_end": 101,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb114": {
+      "lines": [
+        {
+          "frame_end": 85,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb115": {
+      "lines": [
+        {
+          "frame_end": 63,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb116": {
+      "lines": [
+        {
+          "frame_end": 106,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb117": {
+      "lines": [
+        {
+          "frame_end": 76,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb118": {
+      "lines": [
+        {
+          "frame_end": 65,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb121": {
+      "lines": [
+        {
+          "frame_end": 58,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb122": {
+      "lines": [
+        {
+          "frame_end": 58,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb123": {
+      "lines": [
+        {
+          "frame_end": 34,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb124": {
+      "lines": [
+        {
+          "frame_end": 41,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb125": {
+      "lines": [
+        {
+          "frame_end": 57,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb126": {
+      "lines": [
+        {
+          "frame_end": 48,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb129": {
+      "lines": [
+        {
+          "frame_end": 45,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb130": {
+      "lines": [
+        {
+          "frame_end": 45,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb131": {
+      "lines": [
+        {
+          "frame_end": 50,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb136": {
+      "lines": [
+        {
+          "frame_end": 63,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb137": {
+      "lines": [
+        {
+          "frame_end": 75,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb138": {
+      "lines": [
+        {
+          "frame_end": 46,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb140": {
+      "lines": [
+        {
+          "frame_end": 77,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb142": {
+      "lines": [
+        {
+          "frame_end": 64,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb144": {
+      "lines": [
+        {
+          "frame_end": 35,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb145": {
+      "lines": [
+        {
+          "frame_end": 45,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb147": {
+      "lines": [
+        {
+          "frame_end": 72,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb148": {
+      "lines": [
+        {
+          "frame_end": 56,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb149": {
+      "lines": [
+        {
+          "frame_end": 66,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb150": {
+      "lines": [
+        {
+          "frame_end": 72,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb151": {
+      "lines": [
+        {
+          "frame_end": 61,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb152": {
+      "lines": [
+        {
+          "frame_end": 59,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb153": {
+      "lines": [
+        {
+          "frame_end": 55,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb154": {
+      "lines": [
+        {
+          "frame_end": 37,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb155": {
+      "lines": [
+        {
+          "frame_end": 50,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb157": {
+      "lines": [
+        {
+          "frame_end": 50,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb160": {
+      "lines": [
+        {
+          "frame_end": 48,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb162": {
+      "lines": [
+        {
+          "frame_end": 30,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb163": {
+      "lines": [
+        {
+          "frame_end": 36,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb164": {
+      "lines": [
+        {
+          "frame_end": 44,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb165": {
+      "lines": [
+        {
+          "frame_end": 62,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb166": {
+      "lines": [
+        {
+          "frame_end": 62,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb167": {
+      "lines": [
+        {
+          "frame_end": 110,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb168": {
+      "lines": [
+        {
+          "frame_end": 59,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb169": {
+      "lines": [
+        {
+          "frame_end": 48,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb170": {
+      "lines": [
+        {
+          "frame_end": 45,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb171": {
+      "lines": [
+        {
+          "frame_end": 50,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb172": {
+      "lines": [
+        {
+          "frame_end": 61,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb173": {
+      "lines": [
+        {
+          "frame_end": 58,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb174": {
+      "lines": [
+        {
+          "frame_end": 55,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb175": {
+      "lines": [
+        {
+          "frame_end": 49,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb176": {
+      "lines": [
+        {
+          "frame_end": 44,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb177": {
+      "lines": [
+        {
+          "frame_end": 51,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb178": {
+      "lines": [
+        {
+          "frame_end": 61,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb179": {
+      "lines": [
+        {
+          "frame_end": 71,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb185": {
+      "lines": [
+        {
+          "frame_end": 49,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb188": {
+      "lines": [
+        {
+          "frame_end": 74,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb189": {
+      "lines": [
+        {
+          "frame_end": 59,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb190": {
+      "lines": [
+        {
+          "frame_end": 56,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb208": {
+      "lines": [
+        {
+          "frame_end": 66,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb209": {
+      "lines": [
+        {
+          "frame_end": 39,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb210": {
+      "lines": [
+        {
+          "frame_end": 55,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb211": {
+      "lines": [
+        {
+          "frame_end": 48,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb212": {
+      "lines": [
+        {
+          "frame_end": 74,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb213": {
+      "lines": [
+        {
+          "frame_end": 45,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb216": {
+      "lines": [
+        {
+          "frame_end": 51,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb217": {
+      "lines": [
+        {
+          "frame_end": 59,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb220": {
+      "lines": [
+        {
+          "frame_end": 67,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb221": {
+      "lines": [
+        {
+          "frame_end": 77,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb222": {
+      "lines": [
+        {
+          "frame_end": 36,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb232": {
+      "lines": [
+        {
+          "frame_end": 75,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb233": {
+      "lines": [
+        {
+          "frame_end": 110,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb234": {
+      "lines": [
+        {
+          "frame_end": 75,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb237": {
+      "lines": [
+        {
+          "frame_end": 57,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb239": {
+      "lines": [
+        {
+          "frame_end": 54,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb248": {
+      "lines": [
+        {
+          "frame_end": 77,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb249": {
+      "lines": [
+        {
+          "frame_end": 47,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb250": {
+      "lines": [
+        {
+          "frame_end": 65,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb251": {
+      "lines": [
+        {
+          "frame_end": 69,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb253": {
+      "lines": [
+        {
+          "frame_end": 70,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb254": {
+      "lines": [
+        {
+          "frame_end": 48,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb256": {
+      "lines": [
+        {
+          "frame_end": 56,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb258": {
+      "lines": [
+        {
+          "frame_end": 46,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb259": {
+      "lines": [
+        {
+          "frame_end": 48,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb262": {
+      "lines": [
+        {
+          "frame_end": 82,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb263": {
+      "lines": [
+        {
+          "frame_end": 56,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb264": {
+      "lines": [
+        {
+          "frame_end": 62,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb267": {
+      "lines": [
+        {
+          "frame_end": 43,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb269": {
+      "lines": [
+        {
+          "frame_end": 68,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb272r": {
+      "lines": [
+        {
+          "frame_end": 75,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb273r": {
+      "lines": [
+        {
+          "frame_end": 75,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb274r": {
+      "lines": [
+        {
+          "frame_end": 52,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb275r": {
+      "lines": [
+        {
+          "frame_end": 68,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb276r": {
+      "lines": [
+        {
+          "frame_end": 64,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb277r": {
+      "lines": [
+        {
+          "frame_end": 54,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb278r": {
+      "lines": [
+        {
+          "frame_end": 76,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb279r": {
+      "lines": [
+        {
+          "frame_end": 58,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb280r": {
+      "lines": [
+        {
+          "frame_end": 74,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb281r": {
+      "lines": [
+        {
+          "frame_end": 45,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb282r": {
+      "lines": [
+        {
+          "frame_end": 54,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb283r": {
+      "lines": [
+        {
+          "frame_end": 58,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb284r": {
+      "lines": [
+        {
+          "frame_end": 74,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb285r": {
+      "lines": [
+        {
+          "frame_end": 72,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb286r": {
+      "lines": [
+        {
+          "frame_end": 62,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb287r": {
+      "lines": [
+        {
+          "frame_end": 97,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb288r": {
+      "lines": [
+        {
+          "frame_end": 48,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb289r": {
+      "lines": [
+        {
+          "frame_end": 61,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb290r": {
+      "lines": [
+        {
+          "frame_end": 67,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb291r": {
+      "lines": [
+        {
+          "frame_end": 67,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb292r": {
+      "lines": [
+        {
+          "frame_end": 32,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb293r": {
+      "lines": [
+        {
+          "frame_end": 52,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb294r": {
+      "lines": [
+        {
+          "frame_end": 53,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb295r": {
+      "lines": [
+        {
+          "frame_end": 99,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb296r": {
+      "lines": [
+        {
+          "frame_end": 65,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb297r": {
+      "lines": [
+        {
+          "frame_end": 55,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb298r": {
+      "lines": [
+        {
+          "frame_end": 55,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb299r": {
+      "lines": [
+        {
+          "frame_end": 77,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb300r": {
+      "lines": [
+        {
+          "frame_end": 80,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb301r": {
+      "lines": [
+        {
+          "frame_end": 42,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb302r": {
+      "lines": [
+        {
+          "frame_end": 50,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb303r": {
+      "lines": [
+        {
+          "frame_end": 46,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb304r": {
+      "lines": [
+        {
+          "frame_end": 68,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb305r": {
+      "lines": [
+        {
+          "frame_end": 43,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb306r": {
+      "lines": [
+        {
+          "frame_end": 45,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb307r": {
+      "lines": [
+        {
+          "frame_end": 60,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb308r": {
+      "lines": [
+        {
+          "frame_end": 46,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb309r": {
+      "lines": [
+        {
+          "frame_end": 39,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb310r": {
+      "lines": [
+        {
+          "frame_end": 85,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb311r": {
+      "lines": [
+        {
+          "frame_end": 82,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb312r": {
+      "lines": [
+        {
+          "frame_end": 58,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb313r": {
+      "lines": [
+        {
+          "frame_end": 46,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb314r": {
+      "lines": [
+        {
+          "frame_end": 69,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb315r": {
+      "lines": [
+        {
+          "frame_end": 54,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb316r": {
+      "lines": [
+        {
+          "frame_end": 37,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb317r": {
+      "lines": [
+        {
+          "frame_end": 55,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb318r": {
+      "lines": [
+        {
+          "frame_end": 30,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb319r": {
+      "lines": [
+        {
+          "frame_end": 28,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb320r": {
+      "lines": [
+        {
+          "frame_end": 48,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb321r": {
+      "lines": [
+        {
+          "frame_end": 29,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb322r": {
+      "lines": [
+        {
+          "frame_end": 47,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb323r": {
+      "lines": [
+        {
+          "frame_end": 39,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb324r": {
+      "lines": [
+        {
+          "frame_end": 33,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb325r": {
+      "lines": [
+        {
+          "frame_end": 38,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb326r": {
+      "lines": [
+        {
+          "frame_end": 33,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb327r": {
+      "lines": [
+        {
+          "frame_end": 27,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb328r": {
+      "lines": [
+        {
+          "frame_end": 22,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb329r": {
+      "lines": [
+        {
+          "frame_end": 25,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb330r": {
+      "lines": [
+        {
+          "frame_end": 22,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb331r": {
+      "lines": [
+        {
+          "frame_end": 50,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb332r": {
+      "lines": [
+        {
+          "frame_end": 36,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb333r": {
+      "lines": [
+        {
+          "frame_end": 48,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb334r": {
+      "lines": [
+        {
+          "frame_end": 51,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb335r": {
+      "lines": [
+        {
+          "frame_end": 67,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb336r": {
+      "lines": [
+        {
+          "frame_end": 58,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb337r": {
+      "lines": [
+        {
+          "frame_end": 62,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb338r": {
+      "lines": [
+        {
+          "frame_end": 46,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb339r": {
+      "lines": [
+        {
+          "frame_end": 50,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb340r": {
+      "lines": [
+        {
+          "frame_end": 52,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb341r": {
+      "lines": [
+        {
+          "frame_end": 72,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb342r": {
+      "lines": [
+        {
+          "frame_end": 51,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb343r": {
+      "lines": [
+        {
+          "frame_end": 71,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb344r": {
+      "lines": [
+        {
+          "frame_end": 57,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb345r": {
+      "lines": [
+        {
+          "frame_end": 80,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb346r": {
+      "lines": [
+        {
+          "frame_end": 61,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb347r": {
+      "lines": [
+        {
+          "frame_end": 40,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb348r": {
+      "lines": [
+        {
+          "frame_end": 40,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb349r": {
+      "lines": [
+        {
+          "frame_end": 45,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb350r": {
+      "lines": [
+        {
+          "frame_end": 27,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb351r": {
+      "lines": [
+        {
+          "frame_end": 55,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb352r": {
+      "lines": [
+        {
+          "frame_end": 50,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb353r": {
+      "lines": [
+        {
+          "frame_end": 59,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb354r": {
+      "lines": [
+        {
+          "frame_end": 34,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb355r": {
+      "lines": [
+        {
+          "frame_end": 84,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb356r": {
+      "lines": [
+        {
+          "frame_end": 33,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb357r": {
+      "lines": [
+        {
+          "frame_end": 33,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb358r": {
+      "lines": [
+        {
+          "frame_end": 48,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb359r": {
+      "lines": [
+        {
+          "frame_end": 30,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb360r": {
+      "lines": [
+        {
+          "frame_end": 44,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb361r": {
+      "lines": [
+        {
+          "frame_end": 43,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb362r": {
+      "lines": [
+        {
+          "frame_end": 30,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb363r": {
+      "lines": [
+        {
+          "frame_end": 30,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb364r": {
+      "lines": [
+        {
+          "frame_end": 63,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb365r": {
+      "lines": [
+        {
+          "frame_end": 55,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb366r": {
+      "lines": [
+        {
+          "frame_end": 39,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb367r": {
+      "lines": [
+        {
+          "frame_end": 60,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb368r": {
+      "lines": [
+        {
+          "frame_end": 58,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb370r": {
+      "lines": [
+        {
+          "frame_end": 42,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb372r": {
+      "lines": [
+        {
+          "frame_end": 45,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb373r": {
+      "lines": [
+        {
+          "frame_end": 34,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb376r": {
+      "lines": [
+        {
+          "frame_end": 45,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb383r": {
+      "lines": [
+        {
+          "frame_end": 56,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb385r": {
+      "lines": [
+        {
+          "frame_end": 66,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb386r": {
+      "lines": [
+        {
+          "frame_end": 30,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb387r": {
+      "lines": [
+        {
+          "frame_end": 64,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb388r": {
+      "lines": [
+        {
+          "frame_end": 38,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb389r": {
+      "lines": [
+        {
+          "frame_end": 42,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb390r": {
+      "lines": [
+        {
+          "frame_end": 62,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb391r": {
+      "lines": [
+        {
+          "frame_end": 77,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb392r": {
+      "lines": [
+        {
+          "frame_end": 54,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb393r": {
+      "lines": [
+        {
+          "frame_end": 39,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb394r": {
+      "lines": [
+        {
+          "frame_end": 36,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb395r": {
+      "lines": [
+        {
+          "frame_end": 72,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb396r": {
+      "lines": [
+        {
+          "frame_end": 51,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb397r": {
+      "lines": [
+        {
+          "frame_end": 46,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb398r": {
+      "lines": [
+        {
+          "frame_end": 38,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb399r": {
+      "lines": [
+        {
+          "frame_end": 35,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb400r": {
+      "lines": [
+        {
+          "frame_end": 46,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb401r": {
+      "lines": [
+        {
+          "frame_end": 30,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb402r": {
+      "lines": [
+        {
+          "frame_end": 40,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb403r": {
+      "lines": [
+        {
+          "frame_end": 45,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb404r": {
+      "lines": [
+        {
+          "frame_end": 86,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb405r": {
+      "lines": [
+        {
+          "frame_end": 55,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb406r": {
+      "lines": [
+        {
+          "frame_end": 39,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb407r": {
+      "lines": [
+        {
+          "frame_end": 57,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb408r": {
+      "lines": [
+        {
+          "frame_end": 55,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb409r": {
+      "lines": [
+        {
+          "frame_end": 69,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb410r": {
+      "lines": [
+        {
+          "frame_end": 45,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb411r": {
+      "lines": [
+        {
+          "frame_end": 55,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb412r": {
+      "lines": [
+        {
+          "frame_end": 47,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb413r": {
+      "lines": [
+        {
+          "frame_end": 49,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb414r": {
+      "lines": [
+        {
+          "frame_end": 49,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb415r": {
+      "lines": [
+        {
+          "frame_end": 39,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb416r": {
+      "lines": [
+        {
+          "frame_end": 39,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb417r": {
+      "lines": [
+        {
+          "frame_end": 67,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb418r": {
+      "lines": [
+        {
+          "frame_end": 45,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb419r": {
+      "lines": [
+        {
+          "frame_end": 48,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb420r": {
+      "lines": [
+        {
+          "frame_end": 34,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb421r": {
+      "lines": [
+        {
+          "frame_end": 70,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb422r": {
+      "lines": [
+        {
+          "frame_end": 61,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb423r": {
+      "lines": [
+        {
+          "frame_end": 87,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb424r": {
+      "lines": [
+        {
+          "frame_end": 42,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb425r": {
+      "lines": [
+        {
+          "frame_end": 56,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb426r": {
+      "lines": [
+        {
+          "frame_end": 59,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb427r": {
+      "lines": [
+        {
+          "frame_end": 49,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb428r": {
+      "lines": [
+        {
+          "frame_end": 62,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb429r": {
+      "lines": [
+        {
+          "frame_end": 53,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb430r": {
+      "lines": [
+        {
+          "frame_end": 55,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb431r": {
+      "lines": [
+        {
+          "frame_end": 53,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb432r": {
+      "lines": [
+        {
+          "frame_end": 54,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb433r": {
+      "lines": [
+        {
+          "frame_end": 57,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb434r": {
+      "lines": [
+        {
+          "frame_end": 18,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb435r": {
+      "lines": [
+        {
+          "frame_end": 48,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb436r": {
+      "lines": [
+        {
+          "frame_end": 31,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb437r": {
+      "lines": [
+        {
+          "frame_end": 35,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb438r": {
+      "lines": [
+        {
+          "frame_end": 36,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb439r": {
+      "lines": [
+        {
+          "frame_end": 48,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb440r": {
+      "lines": [
+        {
+          "frame_end": 44,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb441r": {
+      "lines": [
+        {
+          "frame_end": 38,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb442r": {
+      "lines": [
+        {
+          "frame_end": 32,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb443r": {
+      "lines": [
+        {
+          "frame_end": 51,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb444r": {
+      "lines": [
+        {
+          "frame_end": 54,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb445r": {
+      "lines": [
+        {
+          "frame_end": 34,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb446r": {
+      "lines": [
+        {
+          "frame_end": 42,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb448r": {
+      "lines": [
+        {
+          "frame_end": 18,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb449r": {
+      "lines": [
+        {
+          "frame_end": 54,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb450r": {
+      "lines": [
+        {
+          "frame_end": 38,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb451r": {
+      "lines": [
+        {
+          "frame_end": 22,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb452r": {
+      "lines": [
+        {
+          "frame_end": 50,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb453r": {
+      "lines": [
+        {
+          "frame_end": 49,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb454r": {
+      "lines": [
+        {
+          "frame_end": 26,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb457r": {
+      "lines": [
+        {
+          "frame_end": 27,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb460r": {
+      "lines": [
+        {
+          "frame_end": 45,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb461r": {
+      "lines": [
+        {
+          "frame_end": 43,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb462r": {
+      "lines": [
+        {
+          "frame_end": 24,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb463r": {
+      "lines": [
+        {
+          "frame_end": 54,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb464r": {
+      "lines": [
+        {
+          "frame_end": 41,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb465r": {
+      "lines": [
+        {
+          "frame_end": 40,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb466r": {
+      "lines": [
+        {
+          "frame_end": 32,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb467r": {
+      "lines": [
+        {
+          "frame_end": 59,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb468r": {
+      "lines": [
+        {
+          "frame_end": 54,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb469r": {
+      "lines": [
+        {
+          "frame_end": 39,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb470r": {
+      "lines": [
+        {
+          "frame_end": 50,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb471r": {
+      "lines": [
+        {
+          "frame_end": 42,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb472r": {
+      "lines": [
+        {
+          "frame_end": 55,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb473r": {
+      "lines": [
+        {
+          "frame_end": 47,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb476r": {
+      "lines": [
+        {
+          "frame_end": 60,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb477r": {
+      "lines": [
+        {
+          "frame_end": 52,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb482r": {
+      "lines": [
+        {
+          "frame_end": 43,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb494r": {
+      "lines": [
+        {
+          "frame_end": 47,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb497r": {
+      "lines": [
+        {
+          "frame_end": 39,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb500r": {
+      "lines": [
+        {
+          "frame_end": 37,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb501r": {
+      "lines": [
+        {
+          "frame_end": 51,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb502r": {
+      "lines": [
+        {
+          "frame_end": 73,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb503r": {
+      "lines": [
+        {
+          "frame_end": 37,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb504r": {
+      "lines": [
+        {
+          "frame_end": 33,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb505r": {
+      "lines": [
+        {
+          "frame_end": 25,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb506r": {
+      "lines": [
+        {
+          "frame_end": 25,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb507r": {
+      "lines": [
+        {
+          "frame_end": 40,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb508r": {
+      "lines": [
+        {
+          "frame_end": 37,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb509r": {
+      "lines": [
+        {
+          "frame_end": 46,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb510r": {
+      "lines": [
+        {
+          "frame_end": 44,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb511r": {
+      "lines": [
+        {
+          "frame_end": 38,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb512r": {
+      "lines": [
+        {
+          "frame_end": 77,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb513r": {
+      "lines": [
+        {
+          "frame_end": 38,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb514r": {
+      "lines": [
+        {
+          "frame_end": 73,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb515r": {
+      "lines": [
+        {
+          "frame_end": 112,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb516r": {
+      "lines": [
+        {
+          "frame_end": 78,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb517r": {
+      "lines": [
+        {
+          "frame_end": 79,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb518r": {
+      "lines": [
+        {
+          "frame_end": 51,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb519r": {
+      "lines": [
+        {
+          "frame_end": 69,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb520r": {
+      "lines": [
+        {
+          "frame_end": 56,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb521r": {
+      "lines": [
+        {
+          "frame_end": 39,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb522r": {
+      "lines": [
+        {
+          "frame_end": 78,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb523r": {
+      "lines": [
+        {
+          "frame_end": 53,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb524r": {
+      "lines": [
+        {
+          "frame_end": 46,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb525r": {
+      "lines": [
+        {
+          "frame_end": 50,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb526r": {
+      "lines": [
+        {
+          "frame_end": 56,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb527r": {
+      "lines": [
+        {
+          "frame_end": 46,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb528r": {
+      "lines": [
+        {
+          "frame_end": 78,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb529r": {
+      "lines": [
+        {
+          "frame_end": 44,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb530r": {
+      "lines": [
+        {
+          "frame_end": 69,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb531r": {
+      "lines": [
+        {
+          "frame_end": 62,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb532r": {
+      "lines": [
+        {
+          "frame_end": 61,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb533r": {
+      "lines": [
+        {
+          "frame_end": 64,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb534r": {
+      "lines": [
+        {
+          "frame_end": 65,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb535r": {
+      "lines": [
+        {
+          "frame_end": 82,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb536r": {
+      "lines": [
+        {
+          "frame_end": 58,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb537r": {
+      "lines": [
+        {
+          "frame_end": 32,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb538r": {
+      "lines": [
+        {
+          "frame_end": 40,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb539r": {
+      "lines": [
+        {
+          "frame_end": 33,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb540r": {
+      "lines": [
+        {
+          "frame_end": 36,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb541r": {
+      "lines": [
+        {
+          "frame_end": 39,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb542r": {
+      "lines": [
+        {
+          "frame_end": 50,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb543r": {
+      "lines": [
+        {
+          "frame_end": 30,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb544r": {
+      "lines": [
+        {
+          "frame_end": 46,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb545r": {
+      "lines": [
+        {
+          "frame_end": 51,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb546r": {
+      "lines": [
+        {
+          "frame_end": 41,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb547r": {
+      "lines": [
+        {
+          "frame_end": 35,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb548r": {
+      "lines": [
+        {
+          "frame_end": 28,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb549r": {
+      "lines": [
+        {
+          "frame_end": 53,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb550r": {
+      "lines": [
+        {
+          "frame_end": 64,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb551r": {
+      "lines": [
+        {
+          "frame_end": 74,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb552r": {
+      "lines": [
+        {
+          "frame_end": 48,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb556r": {
+      "lines": [
+        {
+          "frame_end": 32,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb565r": {
+      "lines": [
+        {
+          "frame_end": 55,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb568r": {
+      "lines": [
+        {
+          "frame_end": 25,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb574r": {
+      "lines": [
+        {
+          "frame_end": 68,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb576r": {
+      "lines": [
+        {
+          "frame_end": 38,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb577r": {
+      "lines": [
+        {
+          "frame_end": 38,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb578r": {
+      "lines": [
+        {
+          "frame_end": 31,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb579r": {
+      "lines": [
+        {
+          "frame_end": 46,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb580r": {
+      "lines": [
+        {
+          "frame_end": 39,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb581r": {
+      "lines": [
+        {
+          "frame_end": 36,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb582r": {
+      "lines": [
+        {
+          "frame_end": 57,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb583": {
+      "lines": [
+        {
+          "frame_end": 89,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 190,
+          "frame_start": 90,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb584": {
+      "lines": [
+        {
+          "frame_end": 89,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 152,
+          "frame_start": 90,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb585": {
+      "lines": [
+        {
+          "frame_end": 103,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 204,
+          "frame_start": 104,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 283,
+          "frame_start": 205,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb586": {
+      "lines": [
+        {
+          "frame_end": 105,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 186,
+          "frame_start": 106,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 270,
+          "frame_start": 187,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb587": {
+      "lines": [
+        {
+          "frame_end": 90,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 180,
+          "frame_start": 91,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb588": {
+      "lines": [
+        {
+          "frame_end": 54,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 143,
+          "frame_start": 55,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 235,
+          "frame_start": 144,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 305,
+          "frame_start": 236,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb589": {
+      "lines": [
+        {
+          "frame_end": 67,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 174,
+          "frame_start": 68,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 206,
+          "frame_start": 175,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb590": {
+      "lines": [
+        {
+          "frame_end": 97,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 163,
+          "frame_start": 98,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 217,
+          "frame_start": 164,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 275,
+          "frame_start": 218,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb591": {
+      "lines": [
+        {
+          "frame_end": 82,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 165,
+          "frame_start": 82,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 232,
+          "frame_start": 166,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb592": {
+      "lines": [
+        {
+          "frame_end": 125,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb593": {
+      "lines": [
+        {
+          "frame_end": 91,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb594": {
+      "lines": [
+        {
+          "frame_end": 82,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 144,
+          "frame_start": 82,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 208,
+          "frame_start": 145,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb595": {
+      "lines": [
+        {
+          "frame_end": 125,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb596": {
+      "lines": [
+        {
+          "frame_end": 69,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 139,
+          "frame_start": 70,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 256,
+          "frame_start": 140,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb597": {
+      "lines": [
+        {
+          "frame_end": 72,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 191,
+          "frame_start": 73,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb598": {
+      "lines": [
+        {
+          "frame_end": 119,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 232,
+          "frame_start": 120,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb599": {
+      "lines": [
+        {
+          "frame_end": 58,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 164,
+          "frame_start": 59,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb600": {
+      "lines": [
+        {
+          "frame_end": 156,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 314,
+          "frame_start": 157,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb601": {
+      "lines": [
+        {
+          "frame_end": 105,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 241,
+          "frame_start": 106,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 354,
+          "frame_start": 242,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 413,
+          "frame_start": 355,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb602": {
+      "lines": [
+        {
+          "frame_end": 90,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 195,
+          "frame_start": 91,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb603": {
+      "lines": [
+        {
+          "frame_end": 60,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 188,
+          "frame_start": 61,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb604": {
+      "lines": [
+        {
+          "frame_end": 147,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb605": {
+      "lines": [
+        {
+          "frame_end": 76,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 163,
+          "frame_start": 77,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 206,
+          "frame_start": 164,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb606": {
+      "lines": [
+        {
+          "frame_end": 136,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 216,
+          "frame_start": 137,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 310,
+          "frame_start": 217,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb607": {
+      "lines": [
+        {
+          "frame_end": 60,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 191,
+          "frame_start": 61,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb608": {
+      "lines": [
+        {
+          "frame_end": 95,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb609": {
+      "lines": [
+        {
+          "frame_end": 79,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 129,
+          "frame_start": 80,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 262,
+          "frame_start": 130,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb610": {
+      "lines": [
+        {
+          "frame_end": 62,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 175,
+          "frame_start": 63,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 308,
+          "frame_start": 176,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb611": {
+      "lines": [
+        {
+          "frame_end": 115,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 186,
+          "frame_start": 116,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 289,
+          "frame_start": 187,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 345,
+          "frame_start": 290,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb612": {
+      "lines": [
+        {
+          "frame_end": 88,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 171,
+          "frame_start": 89,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb613": {
+      "lines": [
+        {
+          "frame_end": 60,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 130,
+          "frame_start": 61,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb614": {
+      "lines": [
+        {
+          "frame_end": 65,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 180,
+          "frame_start": 66,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb615": {
+      "lines": [
+        {
+          "frame_end": 136,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb616": {
+      "lines": [
+        {
+          "frame_end": 90,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 149,
+          "frame_start": 91,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 290,
+          "frame_start": 150,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
+    },
+    "gtb617": {
+      "lines": [
+        {
+          "frame_end": 120,
+          "frame_start": 0,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 183,
+          "frame_start": 121,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        },
+        {
+          "frame_end": 248,
+          "frame_start": 184,
+          "merge": false,
+          "offscreen": true,
+          "speaker": "gtb"
+        }
+      ]
     },
     "keit101r": {
       "lines": [
